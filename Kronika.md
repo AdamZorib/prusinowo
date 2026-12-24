@@ -95,7 +95,7 @@ W grudniu 1866 roku Fritz Görtz z wybudowania pod Prusinowem zamienił najpe
 
 ### Dwa gospodarstwa pod młotkiem
 
-Nie każdemu się udało. We wrześniu 1860 roku gazeta w Gdańsku ogłosiła licytację gospodarstwa Friedricha Petersa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565496) Tydzień wcześniej ogłosiła licytację dawnego państwowego folwarku, który miał Plath. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565490) Ten sam numer 19 był znowu na sprzedaż w 1884 roku. Kosztował 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073)
+Nie każdemu się udało. We wrześniu 1860 roku gazeta w Gdańsku ogłosiła licytację gospodarstwa Friedricha Petersa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565496) Tydzień wcześniej ogłosiła licytację dawnego państwowego folwarku, który miał Plath. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565490) Folwark miał numer 19. W 1884 roku był znowu na sprzedaż. Kosztował 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073)
 
 ## 1871–1918 · „Pomóżcie nam zbudować kościół!”
 
@@ -203,7 +203,7 @@ Gazeta zauważyła coś, o czym sołtys nie wspomniał: „We wsi wyróżnia si
 
 ### Od centrum w lewo
 
-Dziewięć lat później gazeta znowu pytała tego samego sołtysa. Mieszkańców było 164. Na remont czekało trzysta metrów drogi, od skrzyżowania w lewo. Świetlica miała już nowy dach. W środku wsi stanął krzyż. Autobus przyjeżdżał dwa razy dziennie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+W sierpniu 2010 roku gazeta znowu pytała tego samego sołtysa. Mieszkańców było 164. Na remont czekało trzysta metrów drogi, od skrzyżowania w lewo. Świetlica miała już nowy dach. W środku wsi stanął krzyż. Autobus przyjeżdżał dwa razy dziennie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
 „To cicha i spokojna wieś”, powiedział sołtys. „Bardzo fajnie jest latem”. Las zajmuje tu ponad dwie piąte ziemi. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
@@ -239,7 +239,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 VIII 1887** — Botanik Caspary zbiera rośliny. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
-**jesień 1891** — Zawala się ziemianka kamieniarza. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
+**jesień 1891** — Zawala się ziemianka przy budowie szosy. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
 **1896** — Prośba w gazecie: „Pomóżcie nam zbudować kościół!”. [33](https://archive.org/details/diechristlichewe0010vari)
 
