@@ -288,6 +288,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 563 | 551 ewangelików, 12 katolików. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 522 | 519 osób mówiło po niemiecku, 3 po polsku. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 533 | 494 ewangelików, 33 katolików. [43](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) |
+| 1933 | 531 | Spis powszechny. Cała gmina. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 485 | Spis powszechny. Cała gmina. [67](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 80 rodzin | 48 polskich i 32 ukraińskie. [48](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
 | 2001 | 120 | Według gazety. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) |
 | 2010 | 164 | Według gazety. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) |
@@ -320,7 +322,7 @@ W niemieckich wykazach szukaj zestawu *Prützenwalde, Kreis Schlochau*. W pols
 
 Urząd stanu cywilnego był w Cierzniach, po niemiecku Peterswalde. Katolicy należeli do parafii w Uniechowie (Heinrichswalde). Ewangelicy mieli od 1901 roku kościół na miejscu, a pastora w Lędyczku (Landeck). [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [67](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -616,7 +618,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [Topographische Karte 1:25 000, arkusz 2468 Peterswalde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
    Obie wsie, cmentarze, wybudowania. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+67. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Prützenwalde: 1925: 483, 1933: 531, 1939: 485. — Sprawdzono ze źródłem · XII 2026
+
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
