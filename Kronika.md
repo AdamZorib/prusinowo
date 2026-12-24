@@ -76,7 +76,7 @@ Prützenwalde leży tuż przy kolorowej granicy, nad rzeką. Na zachodzie Landec
 
 ### Cennik pastora
 
-5 kwietnia 1824 roku ewangelików z Prusinowa, Rozworów i Cierzni przypisano do kościoła w Ostrzy, po niemiecku Wusters. Od razu ogłoszono ceny. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
+5 kwietnia 1824 roku ewangelików z Prusinowa, [Rozworów](https://adamzorib.github.io/rozwory/) i Cierzni przypisano do kościoła w Ostrzy, po niemiecku Wusters. Od razu ogłoszono ceny. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
 - Chrzest: 10 srebrnych groszy i „zwyczajowy dar” z gospodarstwa.
 - Ślub: 1 [talar](https://adamzorib.github.io/czarne/slownik.html#talar) i [szefel](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa.
@@ -282,7 +282,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1818 | 255 | Według spisu urzędowego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) |
 | przed 1867 | 550 | Druk z 1868 roku. 61 domów. 490 ewangelików, 52 katolików. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
 | 1867 | 561 | Spis powszechny. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 559 | 289 mężczyzn, 270 kobiet. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 559 | 289 mężczyzn, 270 kobiet. 506 ewangelików, 51 katolików, 2 Żydów. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 521 | 493 ewangelików, 28 katolików. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 519 | 501 ewangelików, 18 katolików. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 563 | 551 ewangelików, 12 katolików. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
@@ -366,7 +366,7 @@ Mały przysiółek Prusinowa. [4](https://polona.pl/preview/99632b29-96ee-4580-b
 
 Rzeka płynie głęboką doliną na południe od wsi. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
-**Kroniki okolicy** [Cierznie](https://adamzorib.github.io/cierznie/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Bińcze](https://adamzorib.github.io/bincze/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rozwory](https://adamzorib.github.io/rozwory/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Prusinowie z mapy
 
