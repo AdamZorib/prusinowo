@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Na pociechę wszystkich dusz
 
-Prusinowo leży na południu gminy Debrzno, nad podłużnym stawem, niedaleko rzeki Debrzynki. Do 1945 roku nazywało się Prützenwalde. [1](https://pl.wikipedia.org/wiki/Prusinowo_(wojew%C3%B3dztwo_pomorskie)) [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [4](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Prusinowo leży na południu gminy Debrzno, nad podłużnym stawem, niedaleko rzeki Debrzynki. Do 1945 roku nazywało się Prützenwalde. [1](https://pl.wikipedia.org/wiki/Prusinowo_(wojew%C3%B3dztwo_pomorskie)) [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [4](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Sołtys Jakub
 
@@ -32,7 +32,7 @@ Na początku XV wieku ludzie z Prusinowa musieli mleć zboże w [Cierzniach](ht
 
 ### Las na polach
 
-W 1565 roku królewscy urzędnicy policzyli 70 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka). Czterdzieści zarosło drzewami. Na 22 gospodarowało jedenastu chłopów. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) Pięć lat później ziemi liczono więcej, 80 łanów, ale 49 z nich stało pustych. Karczmy były trzy. [11](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
+W 1565 roku królewscy urzędnicy policzyli 70 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka). Czterdzieści zarosło drzewami. Na 22 gospodarowało jedenastu chłopów. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) Pięć lat później ziemi liczono więcej, 80 łanów, ale 49 z nich stało pustych. Karczmy były trzy. [11](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
 
 ### „I nigdzie indziej”
 
@@ -72,7 +72,7 @@ W 1789 roku Prusinowo było wsią królewską. Miało 32 [dymy](https://adamzo
 
 ![Wieś nad Dobrinką](assets/mapa1800.webp)
 
-Prützenwalde leży tuż przy kolorowej granicy, nad rzeką. Na zachodzie Landeck, czyli Lędyczek. [63](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Prützenwalde leży tuż przy kolorowej granicy, nad rzeką. Na zachodzie Landeck, czyli Lędyczek. [65](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Cennik pastora
 
@@ -139,7 +139,7 @@ Gazeta z Grudziądza o pożegnaniu nauczyciela. [35](https://archive.org/detai
 
 ### Pan Weise
 
-Majątek pod wsią miał Weise. Był naczelnikiem okręgu, do którego należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [62](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) Nie wiemy, czy zawsze chodzi o tę samą osobę.
+Majątek pod wsią miał Weise. Był naczelnikiem okręgu, do którego należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) Nie wiemy, czy zawsze chodzi o tę samą osobę.
 
 ### Kościół ze składek
 
@@ -153,21 +153,21 @@ Pochód ruszył spod domu gospodarza Bahra. Plac ozdobiono zielenią i chorągw
 
 Relacja z uroczystości 7 czerwca 1900 roku. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
-Rok później zjazd ewangelików głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+Rok później zjazd ewangelików głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. Dostało prawie 1200 marek. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
 ### Numer 2 i numer 9
 
-W 1914 roku w Prusinowie były dwa telefony. Weise miał numer 2, a Bahr numer 9. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
+W 1914 roku w Prusinowie były dwa telefony. Weise miał numer 2, a Bahr numer 9. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 ## 1918–1945 · Ostatnie niemieckie lata
 
 ### Siedemdziesięcioro pięcioro dzieci
 
-W 1927 roku do szkoły chodziło 75 dzieci. Miały dwóch nauczycieli. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) Wieś żyła wokół stawu. W środku stał kościół, na wschód od wsi, przy szosie, majątek. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) Kościół, gospodę i szkołę pokazywano na pocztówce „Pozdrowienia z Prützenwalde”. [61](http://wolneforumgdansk.pl/viewtopic.php?t=2700)
+W 1927 roku do szkoły chodziło 75 dzieci. Miały dwóch nauczycieli. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) Wieś żyła wokół stawu. W środku stał kościół, na wschód od wsi, przy szosie, majątek. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) Kościół, gospodę i szkołę pokazywano na pocztówce „Pozdrowienia z Prützenwalde”. [63](http://wolneforumgdansk.pl/viewtopic.php?t=2700)
 
 ![Wieś wokół stawu](assets/mapa1935.webp)
 
-Prützenwalde na mapie 1∶25 000. Rzeka na południu to dzisiejsza Debrzynka. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Prützenwalde na mapie 1∶25 000. Rzeka na południu to dzisiejsza Debrzynka. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Mur pod ochroną
 
@@ -183,29 +183,29 @@ Radzieccy żołnierze zajęli Prusinowo 24 lutego 1945 roku. [46](https://bibli
 
 We wrześniu 1947 roku w Prusinowie mieszkało 48 rodzin polskich i 32 ukraińskie, przywiezione w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [48](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-Uczniowie z Debrzna mieli w szkolnym zbiorze znaczków pismo z tamtych lat. Jeden z gospodarzy z Prusinowa dowiadywał się z niego, że może odebrać swoje zwierzęta na stacji. Stacja nazywała się w piśmie „Słuchów”, a miasto na pieczęci „Frydląd”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) Chodziło o Człuchów i Debrzno. Na tej samej kartce ktoś przybił już stempel „Człuchów”. Kolej pisała inaczej niż poczta. Nazwy dopiero ustalano. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
+Uczniowie z Debrzna mieli w szkolnym zbiorze znaczków pismo z tamtych lat. Jeden z gospodarzy z Prusinowa dowiadywał się z niego, że może odebrać swoje zwierzęta na stacji. Stacja nazywała się w piśmie „Słuchów”, a miasto na pieczęci „Frydląd”. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) Chodziło o Człuchów i Debrzno. Na tej samej kartce ktoś przybił już stempel „Człuchów”. Kolej pisała inaczej niż poczta. Nazwy dopiero ustalano. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
 
-W lipcu 1948 roku kościół był już poświęcony dla katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) Dziś ma wezwanie Matki Boskiej Królowej Polski. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+W lipcu 1948 roku kościół był już poświęcony dla katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) Dziś ma wezwanie Matki Boskiej Królowej Polski. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
 ### Rozsady
 
-W 1953 roku we wsi założono spółdzielnię produkcyjną. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) Wiosną 1968 roku kobiety z Prusinowa miały hodować pod szkłem rozsady warzyw: kapusty, kalafiorów i pomidorów. Dostawały je gospodynie, które brały udział w konkursie na najlepszy ogród. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68093) Rok później w szkole wybuchł pożar. Winny był komin. Ogień szybko ugaszono. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966)
+W 1953 roku we wsi założono spółdzielnię produkcyjną. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) Wiosną 1968 roku kobiety z Prusinowa miały hodować pod szkłem rozsady warzyw: kapusty, kalafiorów i pomidorów. Dostawały je gospodynie, które brały udział w konkursie na najlepszy ogród. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68093) Rok później w szkole wybuchł pożar. Winny był komin. Ogień szybko ugaszono. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966)
 
 ### Woda i książki
 
-W marcu 1985 roku gazeta pisała, że wodociąg w Prusinowie jest dopiero w planach. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) Działał za to punkt biblioteczny. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) Do 1988 roku zmeliorowano też tutejsze pola. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+Od 1954 roku Prusinowo i Rozwory należały do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) Cierznie. [50](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W 1961 roku ją zniesiono i obie wsie trafiły do Debrzna. [51](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) W marcu 1985 roku gazeta pisała, że wodociąg w Prusinowie jest dopiero w planach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) Działał za to punkt biblioteczny. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) Do 1988 roku zmeliorowano też tutejsze pola. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
 
 ### Autobus o 6.30
 
-W styczniu 2001 roku reporter zapytał sołtysa, z czego jest dumny. „Nie ma takiej rzeczy, którą mógłbym się pochwalić”, usłyszał. Wieś miała 120 mieszkańców. Etat miało najpewniej tylko dwoje z nich. Całe rodziny żyły z rent i emerytur. Dzieci wstawały przed szóstą, bo szkolny autobus odjeżdżał o 6.30. Zanim objechał sąsiednie wsie i stanął w Debrznie, mijała godzina. Świetlicy obiecano kiedyś stoły do tenisa. „Do tej pory nie dojechały”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) Dwa lata później zapowiedziano tu dożynki całej gminy. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+W styczniu 2001 roku reporter zapytał sołtysa, z czego jest dumny. „Nie ma takiej rzeczy, którą mógłbym się pochwalić”, usłyszał. Wieś miała 120 mieszkańców. Etat miało najpewniej tylko dwoje z nich. Całe rodziny żyły z rent i emerytur. Dzieci wstawały przed szóstą, bo szkolny autobus odjeżdżał o 6.30. Zanim objechał sąsiednie wsie i stanął w Debrznie, mijała godzina. Świetlicy obiecano kiedyś stoły do tenisa. „Do tej pory nie dojechały”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) Dwa lata później zapowiedziano tu dożynki całej gminy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
-Gazeta zauważyła coś, o czym sołtys nie wspomniał: „We wsi wyróżnia się budynek kościoła”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
+Gazeta zauważyła coś, o czym sołtys nie wspomniał: „We wsi wyróżnia się budynek kościoła”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
 
 ### Od centrum w lewo
 
-Dziewięć lat później gazeta znowu pytała tego samego sołtysa. Mieszkańców było 164. Na remont czekało trzysta metrów drogi, od skrzyżowania w lewo. Świetlica miała już nowy dach. W środku wsi stanął krzyż. Autobus przyjeżdżał dwa razy dziennie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+Dziewięć lat później gazeta znowu pytała tego samego sołtysa. Mieszkańców było 164. Na remont czekało trzysta metrów drogi, od skrzyżowania w lewo. Świetlica miała już nowy dach. W środku wsi stanął krzyż. Autobus przyjeżdżał dwa razy dziennie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
-„To cicha i spokojna wieś”, powiedział sołtys. „Bardzo fajnie jest latem”. Las zajmuje tu ponad dwie piąte ziemi. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+„To cicha i spokojna wieś”, powiedział sołtys. „Bardzo fajnie jest latem”. Las zajmuje tu ponad dwie piąte ziemi. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
 ## Kalendarium
 
@@ -217,7 +217,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1433** — Pusto na 39 łanach z 61. [9](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=177)
 
-**1565** — Jedenastu chłopów, czterdzieści włók pod lasem. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+**1565** — Jedenastu chłopów, czterdzieści włók pod lasem. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
 **12 XII 1596** — Od teraz wieś miele tylko w Lędyczku. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -261,15 +261,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 48 rodzin polskich i 32 ukraińskie. [48](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**25 I 1974** — Prusinowo zostaje parafią. Ksiądz mieszka w Lędyczku. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+**25 I 1974** — Prusinowo zostaje parafią. Ksiądz mieszka w Lędyczku. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
-**13 IX 1980** — Parafia przechodzi do Lędyczka. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+**13 IX 1980** — Parafia przechodzi do Lędyczka. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
-**19 I 2001** — Reporter pyta sołtysa, z czego jest dumny. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
+**19 I 2001** — Reporter pyta sołtysa, z czego jest dumny. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
 
-**13 IX 2003** — Zapowiedziane dożynki całej gminy w Prusinowie. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+**13 IX 2003** — Zapowiedziane dożynki całej gminy w Prusinowie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
-**20 VIII 2010** — 164 mieszkańców i remont drogi. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+**20 VIII 2010** — 164 mieszkańców i remont drogi. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
 ## Liczby, nazwy, osoby
 
@@ -289,8 +289,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1910 | 522 | 519 osób mówiło po niemiecku, 3 po polsku. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 533 | 494 ewangelików, 33 katolików. [43](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) |
 | 1947 | 80 rodzin | 48 polskich i 32 ukraińskie. [48](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
-| 2001 | 120 | Według gazety. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) |
-| 2010 | 164 | Według gazety. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) |
+| 2001 | 120 | Według gazety. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) |
+| 2010 | 164 | Według gazety. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) |
 
 ### Imiona i nazwiska
 
@@ -320,7 +320,7 @@ W niemieckich wykazach szukaj zestawu *Prützenwalde, Kreis Schlochau*. W pols
 
 Urząd stanu cywilnego był w Cierzniach, po niemiecku Peterswalde. Katolicy należeli do parafii w Uniechowie (Heinrichswalde). Ewangelicy mieli od 1901 roku kościół na miejscu, a pastora w Lędyczku (Landeck). [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [67](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -332,11 +332,11 @@ Dotknij punktu na mapie, aby poznać jego związek z Prusinowem. Możesz przeł
 
 ### Prusinowo (Prützenwalde)
 
-Wieś nad podłużnym stawem. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Wieś nad podłużnym stawem. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Majątek (Gut Prützenwalde)
 
-Stał przy szosie na wschód od wsi. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Stał przy szosie na wschód od wsi. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Rozwory (Rosenfelde)
 
@@ -364,7 +364,7 @@ Mały przysiółek Prusinowa. [4](https://polona.pl/preview/99632b29-96ee-4580-b
 
 ### Debrzynka (Dobrinka)
 
-Rzeka płynie głęboką doliną na południe od wsi. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Rzeka płynie głęboką doliną na południe od wsi. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 **Kroniki okolicy** [Rozwory](https://adamzorib.github.io/rozwory/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -374,7 +374,7 @@ Mapa z 1935 roku. Wchodzimy szosą od Rozworów, obchodzimy staw i kończymy 
 
 ### Majątek (Gut)
 
-Czworobok budynków przy szosie. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Czworobok budynków przy szosie. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Skrzyżowanie (Kreuzung)
 
@@ -386,11 +386,11 @@ Kamień węgielny położono 7 czerwca 1900 roku. [36](https://archive.org/deta
 
 ### Staw (Dorfteich)
 
-Domy stoją po obu jego stronach. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Domy stoją po obu jego stronach. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Północna część wsi (Nordteil des Dorfes)
 
-Przez wieś płynie do stawu strumyk. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Przez wieś płynie do stawu strumyk. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Cmentarz (Friedhof)
 
@@ -402,7 +402,7 @@ Samotne gospodarstwa na polach. Z takiego wyjechał na Śląsk Fritz Görtz. [2
 
 ### Debrzynka (Dobrinka)
 
-Woda jest tu dużo niżej niż pola, w głębokiej dolinie. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Woda jest tu dużo niżej niż pola, w głębokiej dolinie. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ## Prützenwalde im Kreis Schlochau
 
@@ -565,52 +565,58 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 49. [Głos Pomorza, IV 1983, rubryka sprzed trzydziestu lat](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) · PL  
    Chłopi z Czarnoszyc i Prusinowa zakładają spółdzielnię produkcyjną. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Głos Słupski, III 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68093) · PL  
+50. [Dziennik Urzędowy WRN w Koszalinie, 1954 nr 17](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   Gromada Cierznie: Cierznie, Prusinowo i Rozwory. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Dziennik Urzędowy WRN w Koszalinie, 1961](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) · PL  
+   Zniesienie gromady Cierznie, wsie przechodzą do Debrzna. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Głos Słupski, III 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68093) · PL  
    Kobiety z Polnicy i Prusinowa hodują rozsady w inspektach. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Głos Koszaliński, VII 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966) · PL  
+53. [Głos Koszaliński, VII 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966) · PL  
    Pożar w szkole w Prusinowie od przewodu kominowego. — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Koszalińsko-Kołobrzeskie Wiadomości Diecezjalne, 1980, nr 9, s. 282, za atlasem poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) · PL  
+54. [Koszalińsko-Kołobrzeskie Wiadomości Diecezjalne, 1980, nr 9, s. 282, za atlasem poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) · PL  
    Parafia Prusinowo z siedzibą w Lędyczku od 25 I 1974, od 13 IX 1980 parafia Lędyczek. — Opracowanie wtórne · odczyt XII 2026
 
-53. [Głos Pomorza, III 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) · PL  
+55. [Głos Pomorza, III 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) · PL  
    Wodociąg w Prusinowie w planach. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Głos Pomorza, III 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) · PL  
+56. [Głos Pomorza, III 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) · PL  
    Punkt biblioteczny w Prusinowie. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Głos Pomorza, I 1988](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848) · PL  
+57. [Głos Pomorza, I 1988](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848) · PL  
    Melioracja w Prusinowie. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 I 2001, „Wieś emerytów i rencistów”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) · PL  
+58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 I 2001, „Wieś emerytów i rencistów”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) · PL  
    Reportaż o sołectwie Prusinowo. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) · PL  
+59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) · PL  
    Zbiór filatelisty: powojenne pismo do p. Jabłońskiego w Prusinowie o odbiorze żywego inwentarza ze stacji Słuchów. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+60. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
    Dożynki gminne w Prusinowie, 13 IX 2003. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VIII 2010, „Sołectwo pod lupą”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) · PL  
+61. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VIII 2010, „Sołectwo pod lupą”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) · PL  
    Reportaż o Prusinowie: 164 mieszkańców, droga, świetlica. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Spis abonentów telefonicznych Prus Wschodnich i Zachodnich, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) · DE  
+62. [Spis abonentów telefonicznych Prus Wschodnich i Zachodnich, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) · DE  
    S. 184, centrala Peterswalde: H. Bahr i O. Weise z Prützenwalde, Katritzki i Lambrecht z Rosenfelde. — Odczyt ze skanu · XII 2026
 
-61. [Pocztówka „Gruss aus Prützenwalde”, obieg 1939 (Wolne Forum Gdańsk)](http://wolneforumgdansk.pl/viewtopic.php?t=2700) · DE  
+63. [Pocztówka „Gruss aus Prützenwalde”, obieg 1939 (Wolne Forum Gdańsk)](http://wolneforumgdansk.pl/viewtopic.php?t=2700) · DE  
    Kościół, gospoda i szkoła. Reprodukcja z aukcji, ze znakiem wodnym. — Odczyt ze skanu · XII 2026
 
-62. [Program progimnazjum w Pr. Friedland, 1882](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) · DE  
+64. [Program progimnazjum w Pr. Friedland, 1882](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) · DE  
    Lista składek na pomoc dla uczniów: Neubauer z Rosenfelde, Weise z Prützenwalde. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+65. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Mapa 1:150 000 z pomiarów 1796–1802. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-64. [Topographische Karte 1:25 000, arkusz 2468 Peterswalde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
+66. [Topographische Karte 1:25 000, arkusz 2468 Peterswalde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
    Obie wsie, cmentarze, wybudowania. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
