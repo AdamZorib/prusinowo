@@ -155,7 +155,7 @@ Jaka to była suma, widać z ogłoszenia sprzed czterech lat. Cały folwark num
 
 ### Skok
 
-Późną jesienią 1891 roku budowano szosę do Prusinowa. Robotnik, który tłukł kamienie na drogę, mieszkał przy niej z żoną i trojgiem dzieci w ziemiance. Pewnego wieczoru belki nad ich głowami zaczęły trzeszczeć. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
+We wrześniu 1891 roku powiat szykował budowę szosy przez Prusinowo. Miała mieć ponad piętnaście kilometrów i kosztować 77 tysięcy marek. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_221_245794/page/n2) Późną jesienią prace już trwały. Robotnik, który tłukł kamienie na drogę, mieszkał przy niej z żoną i trojgiem dzieci w ziemiance. Pewnego wieczoru belki nad ich głowami zaczęły trzeszczeć. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
 Syn stał najbliżej drzwi i zdążył wyskoczyć. Na matkę i dwie dziewczynki zawalił się dach. Ludzie odkopali je po godzinie. Dziewczynki były prawie całe. Matka miała złamane ręce i nogi. Zawieziono ją do szpitala w [Człuchowie](https://adamzorib.github.io/czluchow/). [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
@@ -165,7 +165,7 @@ Wiadomość w gazecie z Torunia, 9 grudnia 1891 roku. [29](https://archive.or
 
 ### Nauczyciel z pszczołami
 
-W 1886 roku Heinrich Gehrke uczył sam 104 dzieci. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) Miał też sad i pszczoły, o których wiedziano daleko poza wsią. Kilka razy dostał za drzewa owocowe nagrodę od władz. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+W 1886 roku Heinrich Gehrke uczył sam 104 dzieci. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) Miał też sad i pszczoły, o których wiedziano daleko poza wsią. Kilka razy dostał za drzewa owocowe nagrodę od władz. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307) W 1897 roku miał trzydzieści trzy roje. Pszczelarze z Prusinowa i okolicy mieli wtedy własne towarzystwo. Zgłosili do nagrody jego pasiekę i jeszcze większą, z czterdziestoma pięcioma rojami. Należała do Neumanna z majątku Riesenthal. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n4)
 
 Odszedł w październiku 1898 roku, po 41 latach. Inspektor wręczył mu odznaczenie przy wszystkich uczniach. Od kolegów dostał rzeźbę nauczającego Chrystusa i krzyż z alabastru. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
 
@@ -185,7 +185,7 @@ Do szkoły w Debrznie chodził wcześniej także Paul Kannenberg, syn właścic
 
 ### Kościół ze składek
 
-Kościół w Ostrzy stał na pustym polu. Opowiadano, że przed dwustu laty zbudował go tamtejszy właściciel. Miał przy tym walczyć z Polakami „z mieczem w ręku”. [33](https://archive.org/details/diechristlichewe0010vari) W 1894 roku parafia postanowiła, że nowy stanie w Prusinowie, bo wieś leży bardziej pośrodku. Pieniędzy nie było. Rok później uchwalono, że najpierw trzeba je zebrać. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399) W 1896 roku wieś prosiła w gazecie: „Pomóżcie nam zbudować kościół!”. [33](https://archive.org/details/diechristlichewe0010vari) Z Westfalii przyszło 30 marek. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+Kościół w Ostrzy stał na pustym polu. Opowiadano, że przed dwustu laty zbudował go tamtejszy właściciel. Miał przy tym walczyć z Polakami „z mieczem w ręku”. [33](https://archive.org/details/diechristlichewe0010vari) Był już w złym stanie, a prowadziła do niego zła, piaszczysta droga. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_260_247857/page/n4) W 1894 roku parafia postanowiła, że nowy stanie w Prusinowie, bo wieś leży bardziej pośrodku. Pieniędzy nie było. Rok później uchwalono, że najpierw trzeba je zebrać. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399) W 1896 roku wieś prosiła w gazecie: „Pomóżcie nam zbudować kościół!”. [33](https://archive.org/details/diechristlichewe0010vari) Z Westfalii przyszło 30 marek. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
 ### 7 czerwca 1900
 
@@ -736,6 +736,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Prützenwalde”. — Odczyt ze skanu · XII 2026
+
+84. [„Der Gesellige”, Grudziądz, nr 219, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n4) · DE  
+   Wiadomość z września 1897: pasieki zgłoszone do nagrody — Odczyt ze skanu · XII 2026
+
+85. [„Der Gesellige”, Grudziądz, nr 260, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_260_247857/page/n4) · DE  
+   Wiadomość znad granicy powiatów z 2 listopada: stary kościół w Ostrzy — Odczyt ze skanu · XII 2026
+
+86. [„Der Gesellige”, Grudziądz, nr 221, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_221_245794/page/n2) · DE  
+   Wiadomość z Człuchowa z 19 września: budowa szosy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
