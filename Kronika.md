@@ -24,6 +24,16 @@ Gospodarz oddawał z łanu osiem korców żyta, cztery jęczmienia, cztery owsa
 
 W dokumencie wieś nazywa się Prusenwalde. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Badacze tłumaczą, że Krzyżacy osadzili tu Prusów, dawny lud znad Bałtyku. [10](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Dawni mieszkańcy pisali ostrożniej: „prawdopodobnie”. [45](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
 
+### Droga margrabiów
+
+W 1374 roku cesarz Karol IV i jego syn Wacław, król Czech, potwierdzili rodowi von Wedel jego zamki, miasta i lasy. Dokument opisuje granice tych dóbr. Od strony Szczecinka granicą była droga. „Nazywa się drogą margrabiów i idzie od wsi Plawen ku wsi Prutzenwalde”. [70](https://www.digitale-sammlungen.de/de/view/bsb10000996?page=158)
+
+![„Markgreuen wech”](assets/droga1374.webp)
+
+Fragment dokumentu w druku z 1859 roku. W ostatnim wierszu „dorp Prutzenwalde”. [70](https://www.digitale-sammlungen.de/de/view/bsb10000996?page=158)
+
+Badacz, który w 1901 roku szukał śladów tej drogi, uznał, że chodzi o Prusinowo. Miał pewne wątpliwości co do samego dokumentu, ale w sprawie drogi mu ufał. [71](https://www.digitale-sammlungen.de/de/view/bsb12069289?page=274)
+
 ### Do młyna w Cierzniach
 
 Na początku XV wieku ludzie z Prusinowa musieli mleć zboże w [Cierzniach](https://adamzorib.github.io/cierznie/). [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1433 roku 39 łanów z 61 stało pustych. [9](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=177)
@@ -89,6 +99,14 @@ Stałej daniny na pastora Prusinowo nie płaciło. Inne wsie dawały mu co roku 
 
 Dekret z opłatami za chrzest, ślub, wpis zgonu i odwiedziny chorego. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
+### Srebro dla państwa
+
+Latem 1848 roku państwo pruskie zbierało od mieszkańców dobrowolne datki na swoje wydatki. Urząd w Kwidzynie drukował listy darczyńców. Jedni dawali pieniądze, inni złoto i srebro. Pod numerem 756 zapisano gospodarza Ludwiga Bordta z Prusinowa. Oddał 31 łutów srebra, czyli prawie pół kilograma. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2) Czy były to monety, łyżki czy guziki, lista nie mówi.
+
+![Numer 756](assets/srebro1848.webp)
+
+Ostatni wiersz: Ludwig Bordt z Prusinowa i jego 31 łutów srebra. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2)
+
 ### Z Pomorza na Śląsk
 
 W grudniu 1866 roku Fritz Görtz z wybudowania pod Prusinowem zamienił najpewniej swoje gospodarstwo na majątek Nieder-Gerlachsheim koło Lubania na Śląsku. [21](https://www.digitale-sammlungen.de/de/view/bsb10001603?page=501) Wieś szybko wtedy rosła. W 1818 roku miała 255 mieszkańców, w 1867 roku już 561. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -96,6 +114,8 @@ W grudniu 1866 roku Fritz Görtz z wybudowania pod Prusinowem zamienił najpe
 ### Dwa gospodarstwa pod młotkiem
 
 Nie każdemu się udało. We wrześniu 1860 roku gazeta w Gdańsku ogłosiła licytację gospodarstwa Friedricha Petersa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565496) Tydzień wcześniej ogłosiła licytację dawnego państwowego folwarku, który miał Plath. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565490) Folwark miał numer 19. W 1884 roku był znowu na sprzedaż. Kosztował 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073)
+
+9 grudnia 1869 roku o pierwszej po południu wyprzedawano dobytek Theodora Buchholza, który gospodarował pod wsią. Kupić można było meble, cztery cielęta, dwa źrebaki, byka, dwie świnie i 45 tysięcy kamieni wapiennych. [73](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462) W sierpniu 1888 roku gazeta podała, że Wilhelm Müller sprzedał 330 mórg razem ze zwierzętami i sprzętem. Kupił je Ernst Panknin ze [Strzeczony](https://adamzorib.github.io/strzeczona/) za 36 300 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814)
 
 ## 1871–1918 · „Pomóżcie nam zbudować kościół!”
 
@@ -116,6 +136,16 @@ Artykuł doktora Carla z Lędyczka w tygodniku lekarskim. [25](https://www.dig
 Od końca lipca do połowy września 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu. 13 sierpnia był w Prusinowie. Przy stawie we wsi znalazł namulnik, malutką roślinę, która rośnie na mokrym mule. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 Była to jego ostatnia wyprawa. Na początku października koledzy z towarzystwa botanicznego wstali z miejsc, żeby uczcić jego pamięć. Potem rozdano im rośliny, które przywiózł z tych jezior. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
+
+### Spadek z Węgier
+
+W kwietniu 1888 roku gazeta z Gdańska powtórzyła niezwykłą wiadomość. Biedny robotnik z Prusinowa dostał w spadku 150 tysięcy marek. Zostawił mu je dziadek, który był kuśnierzem w małym mieście na Węgrzech. Innych spadkobierców nie było. Robotnik musiał wysłać wszystkie potrzebne papiery. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2)
+
+![150 000 marek](assets/spadek1888.webp)
+
+Gazeta z Gdańska o spadku robotnika z Prusinowa, 12 kwietnia 1888 roku. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2)
+
+Jaka to była suma, widać z ogłoszenia sprzed czterech lat. Cały folwark numer 19 kosztował wtedy 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073) Gazeta podała tylko pierwszą literę nazwiska: N. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2) Czy pieniądze naprawdę przyszły, nie wiemy.
 
 ### Skok
 
@@ -139,7 +169,9 @@ Gazeta z Grudziądza o pożegnaniu nauczyciela. [35](https://archive.org/detai
 
 ### Pan Weise
 
-Majątek pod wsią miał Weise. Był naczelnikiem okręgu, do którego należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) Nie wiemy, czy zawsze chodzi o tę samą osobę.
+Pierwszym naczelnikiem okręgu był od czerwca 1874 roku Kannenberg z Prusinowa. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) Potem ten urząd miał Weise, właściciel majątku pod wsią. Do okręgu należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ta sama osoba.
+
+Synowie właściciela chodzili do szkoły w Debrznie. Otto, urodzony w 1878 roku, skończył ją w 1896 roku i chciał być rolnikiem. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521) Johannes był prawie pięć lat młodszy. We wrześniu 1898 roku uczeń Weise, najpewniej on, dostał w szkole książkę „Nasz cesarz” za pilność i dobre zachowanie. [78](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523)
 
 ### Kościół ze składek
 
@@ -187,6 +219,10 @@ Uczniowie z Debrzna mieli w szkolnym zbiorze znaczków pismo z tamtych lat. J
 
 W lipcu 1948 roku kościół był już poświęcony dla katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) Dziś ma wezwanie Matki Boskiej Królowej Polski. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
+### Tokarz
+
+W marcu 1966 roku dziewczyna z Prusinowa zapytała gazetę, gdzie może się dalej uczyć. Redakcja wskazała szkołę zawodową w Człuchowie. Były tam trzy kierunki: mechanik maszyn rolniczych, ślusarz i tokarz. Radziła wybrać ostatni, bo w zawodach „kobiecych” było mało miejsc. „Z decyzją nie można czekać”, dodała. Podania przyjmowano do 30 marca. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66174) Co wybrała dziewczyna, nie wiemy.
+
 ### Rozsady
 
 W 1953 roku we wsi założono spółdzielnię produkcyjną. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) Wiosną 1968 roku kobiety z Prusinowa miały hodować pod szkłem rozsady warzyw: kapusty, kalafiorów i pomidorów. Dostawały je gospodynie, które brały udział w konkursie na najlepszy ogród. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68093) Rok później w szkole wybuchł pożar. Winny był komin. Ogień szybko ugaszono. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966)
@@ -213,6 +249,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 XII 1353** — Przywilej sołtysa Jakuba Wise. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**28 V 1374** — Droga margrabiów prowadzi do wsi Prutzenwalde. [70](https://www.digitale-sammlungen.de/de/view/bsb10000996?page=158)
+
 **1413–1415** — Wieś musi mleć zboże w Cierzniach. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1433** — Pusto na 39 łanach z 61. [9](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=177)
@@ -231,13 +269,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 IV 1824** — Dekret z cennikiem pastora. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
+**VIII–IX 1848** — Ludwig Bordt oddaje państwu 31 łutów srebra. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2)
+
 **4 IX 1860** — Gazeta zapowiada licytację gospodarstwa Petersa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565496)
 
 **19 XII 1866** — Fritz Görtz zamienia gospodarstwo na majątek na Śląsku. [21](https://www.digitale-sammlungen.de/de/view/bsb10001603?page=501)
 
+**9 XII 1869** — Wyprzedaż dobytku Theodora Buchholza. [73](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462)
+
+**VI 1874** — Kannenberg zostaje naczelnikiem okręgu. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1)
+
 **9 XI 1880** — Doktor Carl wyjmuje igłę obok serca. [25](https://www.digitale-sammlungen.de/de/view/bsb11460818?page=141)
 
 **13 VIII 1887** — Botanik Caspary zbiera rośliny. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
+
+**IV 1888** — Gazeta pisze o spadku z Węgier dla robotnika N. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2)
 
 **jesień 1891** — Zawala się ziemianka przy budowie szosy. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
@@ -260,6 +306,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 II 1945** — Wieś zajmują wojska radzieckie. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — 48 rodzin polskich i 32 ukraińskie. [48](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**III 1966** — Gazeta radzi dziewczynie z Prusinowa: zostań tokarzem. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66174)
 
 **25 I 1974** — Prusinowo zostaje parafią. Ksiądz mieszka w Lędyczku. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
@@ -310,6 +358,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Fritz Görtz** — wyjechał na Śląsk w 1866 roku
 
+**Ludwig Bordt** — gospodarz, oddał srebro w 1848 roku
+
+**Theodor Buchholz** — jego dobytek wystawiono na aukcji w 1869 roku
+
 **Kopischke** — pacjentka doktora Carla, 1880 rok
 
 **Heinrich Gehrke** — nauczyciel przez 41 lat
@@ -317,6 +369,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Bahr** — gospodarz, od niego ruszył pochód w 1900 roku
 
 **Weise** — właściciel majątku, naczelnik okręgu w 1891 roku
+
+**Otto i Johannes Weise** — synowie właściciela majątku
 
 ### Gdzie szukać śladów rodziny?
 
@@ -628,6 +682,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+70. [A. F. Riedel, Codex diplomaticus Brandenburgensis, część I, t. 18, 1859, s. 149–150, nr 84 i 85](https://www.digitale-sammlungen.de/de/view/bsb10000996?page=158) · DE  
+   Gubin, 28 V 1374: Karol IV i Wacław potwierdzają dobra rodu von Wedel; granicą jest droga „Markgreuen wech”, od wsi Plawen ku wsi Prutzenwalde (w drugim dokumencie Prussenwalde). — Odczyt ze skanu · XII 2026
+
+71. [Forschungen zur brandenburgischen und preußischen Geschichte, t. 14, 1901, s. 260 („Kleine Mitteilungen”)](https://www.digitale-sammlungen.de/de/view/bsb12069289?page=274) · DE  
+   Przebieg drogi margrabiów; Prutzenwalde z 1374 roku to Prützenwalde na wschód od Landeck. Autor zaznacza, że dokument nie jest zupełnie pewny, ale w tej sprawie mu ufa. — Odczyt ze skanu · XII 2026
+
+72. [Amts-Blatt der Königlichen Regierung zu Marienwerder nr 36, IX 1848, s. 226–227](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2) · DE  
+   Dobrowolne datki na potrzeby państwa, 27 VIII – 2 IX 1848: „756. Hofbes. Hrn. Ludwig Bordt in Prützenwalde 31 Lth. Silber”. — Odczyt ze skanu · XII 2026
+
+73. [Druga Beilage do Oeffentlicher Anzeiger nr 47, Marienwerder, 24 XI 1869](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462) · DE  
+   Aukcja u Theodora Buchholza, Abbau Prützenwalde, 9 XII 1869, godz. 13: meble, 4 cielęta, 2 źrebięta, byk, 2 świnie, 45 000 „Kalksteine”. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Danziger Zeitung nr 8576, 24 VI 1874, wydanie wieczorne, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) · DE  
+   Człuchów, 22 VI 1874: lista zaprzysiężonych naczelników okręgów, wśród nich Kannenberg z Prützenwalde. — Odczyt ze skanu · XII 2026
+
+75. [Danziger Zeitung nr 17017, 12 IV 1888, wydanie wieczorne, s. 3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2) · DE  
+   Debrzno, 9 IV 1888: ubogi robotnik N. z Prützenwalde dziedziczy 150 000 marek po dziadku, kuśnierzu na Węgrzech. — Odczyt ze skanu · XII 2026
+
+76. [Thorner Presse nr 202, VIII 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814) · DE  
+   Gospodarstwo Wilhelma Müllera, 330 mórg z inwentarzem, kupił za 36 300 marek Ernst Panknin ze Strzeczony. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Königliches Progymnasium zu Pr. Friedland, sprawozdanie za rok 1895/96](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521) · DE  
+   Otto Weise, ur. 23 I 1878 w Prützenwalde, syn właściciela majątku, zdał egzamin końcowy, zawód: rolnik. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [Königliches Progymnasium zu Pr. Friedland, sprawozdanie za rok 1898/99](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523) · DE  
+   Johannes Weise, ur. 23 XI 1882 w Prützenwalde, syn właściciela majątku, uczy się dalej w wyższej klasie; na święto Sedanu 1898 uczeń Weise dostał w nagrodę książkę. — Tekst rozpoznany maszynowo · XII 2026
+
+79. [„Głos Słupski” nr 65, 17 III 1966, rubryka „Szkoła dla Ciebie”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66174) · PL  
+   Odpowiedź redakcji dla dziewczyny z Prusinowa: szkoła zawodowa w Człuchowie, najlepiej kierunek tokarz. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
