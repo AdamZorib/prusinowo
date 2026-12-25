@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Na pociechę wszystkich dusz
 
-Prusinowo leży na południu gminy Debrzno, nad podłużnym stawem, niedaleko rzeki Debrzynki. Do 1945 roku nazywało się Prützenwalde. [1](https://pl.wikipedia.org/wiki/Prusinowo_(wojew%C3%B3dztwo_pomorskie)) [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [4](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Prusinowo leży na południu gminy [Debrzno](https://adamzorib.github.io/debrzno/), nad podłużnym stawem, niedaleko rzeki Debrzynki. Do 1945 roku nazywało się Prützenwalde. [1](https://pl.wikipedia.org/wiki/Prusinowo_(wojew%C3%B3dztwo_pomorskie)) [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [4](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Sołtys Jakub
 
@@ -370,7 +370,7 @@ Mały przysiółek Prusinowa. [4](https://polona.pl/preview/99632b29-96ee-4580-b
 
 Rzeka płynie głęboką doliną na południe od wsi. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
-**Kroniki okolicy** [Rozwory](https://adamzorib.github.io/rozwory/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rozwory](https://adamzorib.github.io/rozwory/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Domisław](https://adamzorib.github.io/domislaw/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Prusinowie z mapy
 
