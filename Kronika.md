@@ -173,6 +173,10 @@ Pierwszym naczelnikiem okręgu był od czerwca 1874 roku Kannenberg z Prusinow
 
 Synowie właściciela chodzili do szkoły w Debrznie. Otto, urodzony w 1878 roku, skończył ją w 1896 roku i chciał być rolnikiem. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521) Johannes był prawie pięć lat młodszy. We wrześniu 1898 roku uczeń Weise, najpewniej on, dostał w szkole książkę „Nasz cesarz” za pilność i dobre zachowanie. [78](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523)
 
+Johannes zdał potem maturę w Szczecinku, 22 września 1903 roku, i wrócił na wieś. W 1907 roku był rolnikiem w Prusinowie. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
+
+Do szkoły w Debrznie chodził wcześniej także Paul Kannenberg, syn właściciela majątku. Egzamin końcowy zdał w 1882 roku. [81](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) Rok później dawny uczeń Kannenberg z Prusinowa, najpewniej on, dał szkole pięć książek. [82](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
+
 ### Kościół ze składek
 
 Kościół w Ostrzy stał na pustym polu. Opowiadano, że przed dwustu laty zbudował go tamtejszy właściciel. Miał przy tym walczyć z Polakami „z mieczem w ręku”. [33](https://archive.org/details/diechristlichewe0010vari) W 1894 roku parafia postanowiła, że nowy stanie w Prusinowie, bo wieś leży bardziej pośrodku. Pieniędzy nie było. Rok później uchwalono, że najpierw trzeba je zebrać. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399) W 1896 roku wieś prosiła w gazecie: „Pomóżcie nam zbudować kościół!”. [33](https://archive.org/details/diechristlichewe0010vari) Z Westfalii przyszło 30 marek. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
@@ -712,6 +716,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [„Głos Słupski” nr 65, 17 III 1966, rubryka „Szkoła dla Ciebie”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66174) · PL  
    Odpowiedź redakcji dla dziewczyny z Prusinowa: szkoła zawodowa w Człuchowie, najlepiej kierunek tokarz. — Tekst rozpoznany maszynowo · XII 2026
+
+80. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66) · DE  
+   S. 65: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+81. [Program progimnazjum w Debrznie (Pr. Friedland), 1882](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) · DE  
+   S. 18: tabela egzaminu końcowego, Wielkanoc 1882. — Odczyt ze skanu · XII 2026
+
+82. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15) · DE  
+   S. 16: dary dla szkoły. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
