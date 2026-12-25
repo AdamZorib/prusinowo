@@ -84,6 +84,12 @@ W 1789 roku Prusinowo było wsią królewską. Miało 32 [dymy](https://adamzo
 
 Prützenwalde leży tuż przy kolorowej granicy, nad rzeką. Na zachodzie Landeck, czyli Lędyczek. [65](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Prützenwalde”, czyli szkoła wiejska w Prusinowie. [83](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) To najstarszy ślad szkoły we wsi, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [83](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Cennik pastora
 
 5 kwietnia 1824 roku ewangelików z Prusinowa, [Rozworów](https://adamzorib.github.io/rozwory/) i Cierzni przypisano do kościoła w Ostrzy, po niemiecku Wusters. Od razu ogłoszono ceny. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
@@ -270,6 +276,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1766** — Trzej sołtysi: Löffler, Molzahn i Kuchenbecker. [15](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=168)
 
 **22 II 1773** — Urzędnik zapisuje, że kościół się spalił. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+
+**1823** — Szkoła w Prusinowie zamawia kronikę wydaną w Królewcu. [83](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **5 IV 1824** — Dekret z cennikiem pastora. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
@@ -725,6 +733,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15) · DE  
    S. 16: dary dla szkoły. — Odczyt ze skanu · XII 2026
+
+83. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Prützenwalde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
