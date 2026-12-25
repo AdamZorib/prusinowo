@@ -121,7 +121,7 @@ Była to jego ostatnia wyprawa. Na początku października koledzy z towarzystw
 
 Późną jesienią 1891 roku budowano szosę do Prusinowa. Robotnik, który tłukł kamienie na drogę, mieszkał przy niej z żoną i trojgiem dzieci w ziemiance. Pewnego wieczoru belki nad ich głowami zaczęły trzeszczeć. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
-Syn stał najbliżej drzwi i zdążył wyskoczyć. Na matkę i dwie dziewczynki zawalił się dach. Ludzie odkopali je po godzinie. Dziewczynki były prawie całe. Matka miała złamane ręce i nogi. Zawieziono ją do szpitala w Człuchowie. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
+Syn stał najbliżej drzwi i zdążył wyskoczyć. Na matkę i dwie dziewczynki zawalił się dach. Ludzie odkopali je po godzinie. Dziewczynki były prawie całe. Matka miała złamane ręce i nogi. Zawieziono ją do szpitala w [Człuchowie](https://adamzorib.github.io/czluchow/). [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
 ![Wypadek przy szosie](assets/ziemianka1891.webp)
 
