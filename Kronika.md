@@ -52,9 +52,9 @@ W 1596 roku młynarz z Lędyczka Bartholmes Göde miał dobudować drugą par
 
 Dawny kościół był drewniany, pod wezwaniem Najświętszej Marii Panny. Własnego księdza nie miał. Proboszcz z [Uniechowa](https://adamzorib.github.io/uniechow/) przyjeżdżał najpierw co drugą niedzielę, potem co trzecią. Pola kościelne dzierżawili w 1652 roku Adam Bar, Grzegorz Jot, Jan Kop i Marcin Jot. [6](http://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/113)
 
-### Dwóch
+### Z czternastu gospodarzy dwóch
 
-W 1664 roku, cztery lata po wojnie ze Szwedami, urzędnik zapisał: „Gburów bywało 14, teraz ich jest 2”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. Dziewięciu dawnych gburów nie miało już koni ani wołów. Zostali ogrodnikami i odrabiali robotę ręcznie. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1664 roku, cztery lata po wojnie ze Szwedami, urzędnik zapisał: „[Gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) bywało 14, teraz ich jest 2”. Dziewięciu dawnych gburów nie miało już koni ani wołów. Zostali ogrodnikami i odrabiali robotę ręcznie. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 Ci dwaj, którzy zostali, płacili czynsz. Owsa, kur, jaj i gęsi „dla ubóstwa do tych czas nic nie oddali”. Z trzech karczem działała jedna. Obok wsi był za to duży zamkowy [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Musieli na nim pracować także ludzie z Cierzni. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -107,35 +107,35 @@ Dekret z opłatami za chrzest, ślub, wpis zgonu i odwiedziny chorego. [17](ht
 
 ### Pięć podpisów
 
-Wiosną 1848 roku Prusy miały dostać nowe prawo wyborcze. 26 marca ludzie z powiatu człuchowskiego napisali w tej sprawie do gazet w Berlinie. Odpowiadali na wezwanie władz Wrocławia, żeby powiedzieć królowi, czego chce kraj. Chcieli, żeby król ustalił to prawo razem ze zjednoczonym sejmem, czyli zjazdem przedstawicieli wszystkich prowincji. Protestowali przeciw temu, żeby wydano je od razu, bez rady sejmu. O tym, kto ma głosować, list nie mówi. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13)
+Wiosną 1848 roku Prusy miały dostać nowe prawo wyborcze. 26 marca ludzie z powiatu człuchowskiego napisali w tej sprawie do gazet w Berlinie. Odpowiadali na wezwanie władz Wrocławia, żeby powiedzieć królowi, czego chce kraj. Chcieli, żeby król ustalił to prawo razem ze zjednoczonym sejmem, czyli zjazdem przedstawicieli wszystkich prowincji. Protestowali przeciw temu, żeby wydano je od razu, bez rady sejmu. O tym, kto ma głosować, list nie mówi. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13)
 
 ![„Unser Wunsch ist”](assets/u_list1848.webp)
 
-Po polsku: nasze życzenie jest takie. Koniec listu i podpisy z Lędyczka i Prusinowa, berlińska gazeta z 3 kwietnia 1848 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+Po polsku: nasze życzenie jest takie. Koniec listu i podpisy z Lędyczka i Prusinowa, berlińska gazeta z 3 kwietnia 1848 roku. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
 
-Dwa tygodnie później król wydał prawo wyborcze. Najpierw wysłuchał zjednoczonego sejmu. Głosować mógł Prusak, który skończył 24 lata, jeśli od pół roku mieszkał w gminie i nie żył z zasiłku dla ubogich. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IQ2G5VQW7OBJKNMB3UGRYTS5RRP4WBQV?issuepage=1)
+Dwa tygodnie później król wydał prawo wyborcze. Najpierw wysłuchał zjednoczonego sejmu. Głosować mógł Prusak, który skończył 24 lata, jeśli od pół roku mieszkał w gminie i nie żył z zasiłku dla ubogich. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IQ2G5VQW7OBJKNMB3UGRYTS5RRP4WBQV?issuepage=1)
 
-Z Prusinowa podpisało się pięciu ludzi: sołtysi Falkenberg i Kuchenbecker, dzierżawca wieczysty Kath oraz gospodarze Carl Roß i Wilhelm Müller. Dzierżawca wieczysty mógł zostawić ziemię dzieciom, ale płacił za nią stały czynsz. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) Są też podpisy z [Cierzni](https://adamzorib.github.io/cierznie/), [Rozworów](https://adamzorib.github.io/rozwory/) i [Lędyczka](https://adamzorib.github.io/ledyczek/), a także władz miasta Czarne i właścicieli majątków. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+Z Prusinowa podpisało się pięciu ludzi: sołtysi Falkenberg i Kuchenbecker, dzierżawca wieczysty Kath oraz gospodarze Carl Roß i Wilhelm Müller. Dzierżawca wieczysty mógł zostawić ziemię dzieciom, ale płacił za nią stały czynsz. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) Są też podpisy z [Cierzni](https://adamzorib.github.io/cierznie/), [Rozworów](https://adamzorib.github.io/rozwory/) i [Lędyczka](https://adamzorib.github.io/ledyczek/), a także władz miasta Czarne i właścicieli majątków. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
 
-Sołtys o nazwisku Kuchenbecker był tu już w 1766 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=168) Czy to ta sama rodzina, nie wiemy. W 1828 roku dzierżawca Kath z Prusinowa dostał pieniądze po pożarze. [114](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85) Możliwe, że to ten sam człowiek.
+Sołtys o nazwisku Kuchenbecker był tu już w 1766 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=168) Czy to ta sama rodzina, nie wiemy. W 1828 roku dzierżawca Kath z Prusinowa dostał pieniądze po pożarze. [113](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85) Możliwe, że to ten sam Kath, który podpisał list.
 
 ### Srebro dla państwa
 
-Latem 1848 roku państwo pruskie potrzebowało pieniędzy. Brało od mieszkańców dobrowolną pożyczkę i obiecywało pięć procent rocznie. Oddać dług musiało dopiero po dziesięciu latach. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) Urząd w Kwidzynie drukował listy tych, którzy coś wpłacili. Jedni dawali pieniądze, inni złoto i srebro. Pod numerem 756 zapisano gospodarza Ludwiga Bordta z Prusinowa. Oddał 31 łutów srebra, czyli prawie pół kilograma. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2) Czy były to monety, łyżki czy guziki, lista nie mówi.
+Latem 1848 roku państwo pruskie potrzebowało pieniędzy. Brało od mieszkańców dobrowolną pożyczkę i obiecywało pięć procent rocznie. Oddać dług musiało dopiero po dziesięciu latach. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) Urząd w Kwidzynie drukował listy tych, którzy coś wpłacili. Jedni dawali pieniądze, inni złoto i srebro. Pod numerem 756 zapisano gospodarza Ludwiga Bordta z Prusinowa. Oddał 31 łutów srebra, czyli prawie pół kilograma. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2) Czy były to monety, łyżki czy guziki, lista nie mówi.
 
 ![Numer 756](assets/srebro1848.webp)
 
 Ostatni wiersz: Ludwig Bordt z Prusinowa i jego 31 łutów srebra. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2)
 
+### Gospodarstwa na sprzedaż
+
+We wrześniu 1860 roku gazeta w Gdańsku ogłosiła licytację gospodarstwa Friedricha Petersa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565496) Tydzień wcześniej ogłosiła licytację dawnego państwowego folwarku, który miał Plath. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565490) Folwark miał numer 19. W 1884 roku był znowu na sprzedaż. Kosztował 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073)
+
+9 grudnia 1869 roku o pierwszej po południu wyprzedawano dobytek Theodora Buchholza, który gospodarował pod wsią. Kupić można było meble, cztery cielęta, dwa źrebaki, byka, dwie świnie i 45 tysięcy kamieni wapiennych. [73](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462) W sierpniu 1888 roku gazeta podała, że Wilhelm Müller sprzedał 330 mórg razem ze zwierzętami i sprzętem. Kupił je Ernst Panknin ze [Strzeczony](https://adamzorib.github.io/strzeczona/) za 36 300 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814)
+
 ### Z Pomorza na Śląsk
 
 W grudniu 1866 roku Fritz Görtz z wybudowania pod Prusinowem zamienił najpewniej swoje gospodarstwo na majątek Nieder-Gerlachsheim koło Lubania na Śląsku. [21](https://www.digitale-sammlungen.de/de/view/bsb10001603?page=501) Wieś szybko wtedy rosła. W 1818 roku miała 255 mieszkańców, w 1867 roku już 561. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
-
-### Dwa gospodarstwa pod młotkiem
-
-Nie każdemu się udało. We wrześniu 1860 roku gazeta w Gdańsku ogłosiła licytację gospodarstwa Friedricha Petersa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565496) Tydzień wcześniej ogłosiła licytację dawnego państwowego folwarku, który miał Plath. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565490) Folwark miał numer 19. W 1884 roku był znowu na sprzedaż. Kosztował 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073)
-
-9 grudnia 1869 roku o pierwszej po południu wyprzedawano dobytek Theodora Buchholza, który gospodarował pod wsią. Kupić można było meble, cztery cielęta, dwa źrebaki, byka, dwie świnie i 45 tysięcy kamieni wapiennych. [73](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462) W sierpniu 1888 roku gazeta podała, że Wilhelm Müller sprzedał 330 mórg razem ze zwierzętami i sprzętem. Kupił je Ernst Panknin ze [Strzeczony](https://adamzorib.github.io/strzeczona/) za 36 300 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814)
 
 ## 1871–1918 · „Pomóżcie nam zbudować kościół!”
 
@@ -150,6 +150,10 @@ Trzeciego dnia pacjentka sama przyszła do niego na zdjęcie szwów. [25](https:
 ![„Rzadki przypadek z praktyki”](assets/igla1880.webp)
 
 Artykuł doktora Carla z Lędyczka w tygodniku lekarskim. [25](https://www.digitale-sammlungen.de/de/view/bsb11460818?page=141)
+
+### Pan Kannenberg i jego syn
+
+Pierwszym naczelnikiem okręgu był od czerwca 1874 roku Kannenberg z Prusinowa. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) Do szkoły w Debrznie chodził Paul Kannenberg, syn właściciela majątku. Egzamin końcowy zdał w 1882 roku. [81](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) Rok później dawny uczeń Kannenberg z Prusinowa, najpewniej on, dał szkole pięć książek. [82](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
 
 ### Profesor nad stawem
 
@@ -169,15 +173,15 @@ Jaka to była suma, widać z ogłoszenia sprzed czterech lat. Cały folwark num
 
 ### Trzy miejscowości, jedne zakupy
 
-24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Prusinowo połączono z [Cierzniami](https://adamzorib.github.io/cierznie/) i [Lędyczkiem](https://adamzorib.github.io/ledyczek/). Przewodniczył Kannenberg z Prusinowa, a zastępował go Schlüter, burmistrz Lędyczka. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Prusinowo połączono z [Cierzniami](https://adamzorib.github.io/cierznie/) i [Lędyczkiem](https://adamzorib.github.io/ledyczek/). Przewodniczył Kannenberg z Prusinowa, a zastępował go Schlüter, burmistrz Lędyczka. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 ### „Wujek od polowania”
 
-Na początku 1890 roku ktoś z Prusinowa zapytał berlińską gazetę o polowanie. Nazwiska nie znamy. Gazeta nazwała go „Jagdonkel”, czyli „wujek od polowania”. Jego pytań nie wydrukowała, tylko odpowiedzi. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6)
+Na początku 1890 roku ktoś z Prusinowa zapytał berlińską gazetę o polowanie. Nazwiska nie znamy. Gazeta nazwała go „Jagdonkel”, czyli „wujek od polowania”. Jego pytań nie wydrukowała, tylko odpowiedzi. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6)
 
-Na wspólnym terenie gospodarzy można było albo nie polować, albo wydzierżawić polowanie, albo zatrudnić myśliwego na ich rachunek. Nigdzie nie jest jednak napisane, że naczelnik gminy może polować „na własną rękę i do własnej kieszeni”. Gospodarze nie mogli też połączyć swoich pól i założyć osobnego terenu do polowań. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6) Czy naczelnik naprawdę tak polował, nie wiemy. Powiatu gazeta nie podała, ale innej wsi o nazwie Prützenwalde nie znamy.
+Na wspólnym terenie gospodarzy można było albo nie polować, albo wydzierżawić polowanie, albo zatrudnić myśliwego na ich rachunek. Nigdzie nie jest jednak napisane, że naczelnik gminy może polować „na własną rękę i do własnej kieszeni”. Gospodarze nie mogli też połączyć swoich pól i założyć osobnego terenu do polowań. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6) Czy naczelnik naprawdę tak polował, nie wiemy. Powiatu gazeta nie podała, ale innej wsi o nazwie Prützenwalde nie znamy.
 
-### Skok
+### Ziemianka przy szosie
 
 We wrześniu 1891 roku powiat szykował budowę szosy przez Prusinowo. Miała mieć ponad piętnaście kilometrów i kosztować 77 tysięcy marek. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_221_245794/page/n2) Późną jesienią prace już trwały. Robotnik, który tłukł kamienie na drogę, mieszkał przy niej z żoną i trojgiem dzieci w ziemiance. Pewnego wieczoru belki nad ich głowami zaczęły trzeszczeć. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
@@ -199,83 +203,85 @@ Gazeta z Grudziądza o pożegnaniu nauczyciela. [35](https://archive.org/detai
 
 ### Pan Weise
 
-Pierwszym naczelnikiem okręgu był od czerwca 1874 roku Kannenberg z Prusinowa. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) Potem ten urząd miał Weise, właściciel majątku pod wsią. Do okręgu należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W październiku 1893 roku Weise z Prusinowa sprzedawał przez gazetę ręczną wirówkę, czyli maszynę, która oddziela śmietanę od mleka. Chciał za nią 225 marek. Przerabiała sto litrów na godzinę i według ogłoszenia nie hałasowała. Pozbywał się jej, bo zakładano spółdzielnię mleczarską. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13) Gdzie, tego gazeta nie mówi. Najpewniej w sąsiedniej Trudnej, po niemiecku Kappe. Mleczarnia miała tam statut od 28 marca 1893 roku, a w zarządzie był Theodor Weise z Prusinowa. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24) W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ta sama osoba.
+Po Kannenbergu naczelnikiem okręgu był Weise, właściciel majątku pod wsią. Do okręgu należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929)
+
+W październiku 1893 roku Weise z Prusinowa sprzedawał przez gazetę ręczną wirówkę, czyli maszynę, która oddziela śmietanę od mleka. Chciał za nią 225 marek. Przerabiała sto litrów na godzinę i według ogłoszenia nie hałasowała. Pozbywał się jej, bo zakładano spółdzielnię mleczarską. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13) Gdzie, tego gazeta nie mówi. Najpewniej w sąsiedniej Trudnej, po niemiecku Kappe. Mleczarnia miała tam statut od 28 marca 1893 roku, a w zarządzie był Theodor Weise z Prusinowa. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24) W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ta sama osoba.
 
 ![„Handcentrifuge für 225 Mk.”](assets/u_wirowka1893.webp)
 
 Po polsku: ręczna wirówka za 225 marek. Prützenwalde to dawna nazwa Prusinowa. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13)
 
-Theodor Weise był w zarządzie mleczarni do śmierci. W lipcu 1902 roku już nie żył, a na jego miejsce wszedł syn Otto. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZSDVSO2SMWWIP4KNQEDYAS66PGSZSGYH?issuepage=18) [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6FQ4DBLNR45WYHAC6LXNE4RR5N5ZMGUQ?issuepage=8) W grudniu 1910 roku członkowie spółdzielni postanowili, że będą też prowadzić piekarnię. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OYFVVUFVC6BDA6SWTUI546CVL4EYT2?issuepage=29)
+Theodor Weise był w zarządzie mleczarni do śmierci. W lipcu 1902 roku już nie żył, a na jego miejsce wszedł syn Otto. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZSDVSO2SMWWIP4KNQEDYAS66PGSZSGYH?issuepage=18) [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6FQ4DBLNR45WYHAC6LXNE4RR5N5ZMGUQ?issuepage=8) W grudniu 1910 roku członkowie spółdzielni postanowili, że będą też prowadzić piekarnię. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OYFVVUFVC6BDA6SWTUI546CVL4EYT2?issuepage=29)
+
+### Otto i Johannes Weise
 
 Synowie właściciela chodzili do szkoły w Debrznie. Otto, urodzony w 1878 roku, skończył ją w 1896 roku i chciał być rolnikiem. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521) Johannes był prawie pięć lat młodszy. We wrześniu 1898 roku uczeń Weise, najpewniej on, dostał w szkole książkę „Nasz cesarz” za pilność i dobre zachowanie. [78](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523)
 
 Johannes zdał potem maturę w Szczecinku, 22 września 1903 roku, i wrócił na wieś. W 1907 roku był rolnikiem w Prusinowie. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
 
-W styczniu 1909 roku właściciel majątku Weise, najpewniej Otto, szukał przez gazetę młodego rolnika do pomocy, od 1 kwietnia. Gospodarstwo miało 900 mórg, czyli około 230 hektarów. Kandydat miał pochodzić z dobrej rodziny i mieć praktyczne oko. Pensja wynosiła 400 marek, najpewniej za rok. Na końcu Weise dopisał: „Etwas Polnisch erw.”, czyli mile widziany język polski, choć trochę. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4) Po co, nie wyjaśnił. W spisie z grudnia 1910 roku tylko trzy osoby w Prusinowie podały polski jako swój język. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Może chodziło o robotników, którzy przyjeżdżali na sezon. W styczniu 1910 roku Weise szukał pomocnika znowu. O polskim już nie pisał. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI44L4XBED6G3ZUV22EIJCOPMPGNYKFX?issuepage=6)
+W styczniu 1909 roku właściciel majątku Weise, najpewniej Otto, szukał przez gazetę młodego rolnika do pomocy, od 1 kwietnia. Gospodarstwo miało 900 mórg, czyli około 230 hektarów. Kandydat miał pochodzić z dobrej rodziny i mieć praktyczne oko. Pensja wynosiła 400 marek, najpewniej za rok. Na końcu Weise dopisał: „Etwas Polnisch erw.”, czyli mile widziany język polski, choć trochę. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4) Po co, nie wyjaśnił. W spisie z grudnia 1910 roku tylko trzy osoby w Prusinowie podały polski jako swój język. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Może chodziło o robotników, którzy przyjeżdżali na sezon. W styczniu 1910 roku Weise szukał pomocnika znowu. O polskim już nie pisał. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI44L4XBED6G3ZUV22EIJCOPMPGNYKFX?issuepage=6)
 
 ![„Etwas Polnisch erw.”](assets/u_pomocnik1909.webp)
 
-Po polsku: mile widziany język polski, choć trochę. Weise szuka młodego rolnika do pomocy, styczeń 1909 roku. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4)
+Po polsku: mile widziany język polski, choć trochę. Weise szuka młodego rolnika do pomocy, styczeń 1909 roku. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4)
 
-W sierpniu 1911 roku berlińska gazeta podała, że rolnik Weise z Prusinowa kupił folwark Neufeld. Miał 312 hektarów i kosztował 285 000 marek. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) Gazeta umieściła go w powiecie miasteckim, najpewniej przez pomyłkę. Neufeld leżało koło [Białego Boru](https://adamzorib.github.io/bialy-bor/#gorzelnia1897). W październiku 1913 roku do zarządu tamtejszej gorzelni wszedł Hans Weise z Neufeld. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21) Hans to skrót od Johannes, więc to najpewniej on. Gdy Otto zginął w 1914 roku, zgłoszenia do pracy na tutejszym majątku przyjmował też Weise z Neufeld. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPH7KSG6KFSED76PXBETJICGCCG7OZFQ?issuepage=11)
-
-Do szkoły w Debrznie chodził wcześniej także Paul Kannenberg, syn właściciela majątku. Egzamin końcowy zdał w 1882 roku. [81](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) Rok później dawny uczeń Kannenberg z Prusinowa, najpewniej on, dał szkole pięć książek. [82](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
+W sierpniu 1911 roku berlińska gazeta podała, że rolnik Weise z Prusinowa kupił folwark Neufeld. Miał 312 hektarów i kosztował 285 000 marek. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) Gazeta umieściła go w powiecie miasteckim, najpewniej przez pomyłkę. Neufeld leżało koło [Białego Boru](https://adamzorib.github.io/bialy-bor/#gorzelnia1897). W październiku 1913 roku do zarządu tamtejszej gorzelni wszedł Hans Weise z Neufeld. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21) Hans to skrót od Johannes, więc to najpewniej on. Gdy Otto zginął w 1914 roku, zgłoszenia do pracy na tutejszym majątku przyjmował też Weise z Neufeld. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPH7KSG6KFSED76PXBETJICGCCG7OZFQ?issuepage=11)
 
 ### Kościół ze składek
 
 Kościół w Ostrzy stał na pustym polu. Opowiadano, że przed dwustu laty zbudował go tamtejszy właściciel. Miał przy tym walczyć z Polakami „z mieczem w ręku”. [33](https://archive.org/details/diechristlichewe0010vari) Był już w złym stanie, a prowadziła do niego zła, piaszczysta droga. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_260_247857/page/n4) W 1894 roku parafia postanowiła, że nowy stanie w Prusinowie, bo wieś leży bardziej pośrodku. Pieniędzy nie było. Rok później uchwalono, że najpierw trzeba je zebrać. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399) W 1896 roku wieś prosiła w gazecie: „Pomóżcie nam zbudować kościół!”. [33](https://archive.org/details/diechristlichewe0010vari) Z Westfalii przyszło 30 marek. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
-Na niedzielę 18 czerwca 1899 roku jeden z ewangelickich kościołów w Toruniu zapowiedział kolektę na budowę w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2) Ile zebrano, nie wiemy. W styczniu 1900 roku gazeta podała dwa większe dary. Synod, czyli zjazd ewangelików z całej prowincji, dał 800 marek. Towarzystwo Gustawa Adolfa z Gdańska, które wspierało parafie ewangelickie, przysłało 750 marek. Budowa miała ruszyć wiosną. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_011_260110/page/n1)
+Na niedzielę 18 czerwca 1899 roku jeden z ewangelickich kościołów w Toruniu zapowiedział kolektę na budowę w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2) Ile zebrano, nie wiemy.
 
 ![„Kirchbau in Prützenwalde”](assets/u_kolekta1899.webp)
 
 Zapowiedź nabożeństw w Toruniu. Przy drugim kościele zapisano, że pieniądze zbiera się na budowę w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2)
 
-O pieniądze proszono także daleko stąd. W czerwcu 1899 roku gazeta z Saksonii opisała zjazd Towarzystwa Gustawa Adolfa we Frankenbergu. Mówił tam pastor Müller z [Lędyczka](https://adamzorib.github.io/ledyczek/). Budowę kościoła w Prusinowie nazwał pilną potrzebą. Opowiadał, że w Prusach Zachodnich dzieci nieraz mają trzydzieści kilometrów drogi na naukę do konfirmacji. O katolikach mówił wrogo. Zarzucał im, że sieją niezgodę w małżeństwach, w których mąż i żona są różnych wyznań. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLZIG22DR64W7DBZR7GVQUENG2NUTZUK?issuepage=5) To głos jednej strony.
+O pieniądze proszono także daleko stąd. W czerwcu 1899 roku gazeta z Saksonii opisała zjazd we Frankenbergu. Był to zjazd Towarzystwa Gustawa Adolfa, które wspierało parafie ewangelickie. Mówił tam pastor Müller z [Lędyczka](https://adamzorib.github.io/ledyczek/). Budowę kościoła w Prusinowie nazwał pilną potrzebą. Opowiadał, że w Prusach Zachodnich dzieci nieraz mają trzydzieści kilometrów drogi na naukę do konfirmacji. O katolikach mówił wrogo. Zarzucał im, że sieją niezgodę w małżeństwach, w których mąż i żona są różnych wyznań. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLZIG22DR64W7DBZR7GVQUENG2NUTZUK?issuepage=5) To głos jednej strony.
 
-W tym samym miesiącu inna gazeta podała, że najwyższe władze Kościoła ewangelickiego w Berlinie przekazały na budowę 3000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3) W czerwcu 1900 roku lipski związek Towarzystwa zebrał się w Zwickau. Dał 5500 marek trzem gminom razem. Jedna była w Czechach, druga na Węgrzech, a trzecią było Prusinowo. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MORCYFSLJGRMG4BZIL45PGJU2USOBJ?issuepage=6) Ile z tego przypadło Prusinowu, gazeta nie napisała.
+W tym samym miesiącu inna gazeta podała, że najwyższe władze Kościoła ewangelickiego w Berlinie przekazały na budowę 3000 marek. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3) W styczniu 1900 roku gazeta podała dwa następne dary. Synod, czyli zjazd ewangelików z całej prowincji, dał 800 marek, a Towarzystwo Gustawa Adolfa z Gdańska 750 marek. Budowa miała ruszyć wiosną. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_011_260110/page/n1) W czerwcu 1900 roku lipski związek Towarzystwa zebrał się w Zwickau. Dał 5500 marek trzem gminom razem. Jedna była w Czechach, druga na Węgrzech, a trzecią było Prusinowo. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MORCYFSLJGRMG4BZIL45PGJU2USOBJ?issuepage=6) Ile z tego przypadło Prusinowu, gazeta nie napisała.
 
-### 7 czerwca 1900
+### Kamień węgielny
 
-Pochód ruszył spod domu gospodarza Bahra. Plac ozdobiono zielenią i chorągwiami. Pastor odczytał dokument, potem uderzono młotkiem i zamurowano go. Kościół miał się nazywać Chrystusowy. Obiad w hotelu Nitza w Lędyczku trwał do dziesiątej wieczorem. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
+7 czerwca 1900 roku pochód ruszył spod domu gospodarza Bahra. Plac ozdobiono zielenią i chorągwiami. Pastor odczytał dokument, potem uderzono młotkiem i zamurowano go. Kościół miał się nazywać Chrystusowy. Obiad w hotelu Nitza w Lędyczku trwał do dziesiątej wieczorem. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
 ![Kamień węgielny](assets/kamien1900.webp)
 
 Relacja z uroczystości 7 czerwca 1900 roku. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
-W grudniu 1900 roku gazeta podała, że kościół stoi już w stanie surowym, czyli jeszcze bez wykończenia. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4) W 1901 roku zjazd Towarzystwa Gustawa Adolfa głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. Dostało prawie 1200 marek. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) Stary kościół stał w Ostrzy, po niemiecku Wusters. W marcu 1907 roku gazeta podała, że tamtejszy majątek kupiły lasy państwowe. Zapłaciły 100 300 marek. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+W grudniu 1900 roku gazeta podała, że kościół stoi już w stanie surowym, czyli jeszcze bez wykończenia. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4) W 1901 roku zjazd Towarzystwa Gustawa Adolfa głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. Dostało prawie 1200 marek. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) W marcu 1907 roku gazeta podała, że majątek w Ostrzy, po niemiecku Wusters, kupiły lasy państwowe. Zapłaciły 100 300 marek. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
 ### Wspólna kasa
 
-Prusinowo, [Rozwory](https://adamzorib.github.io/rozwory/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. Założono ją 14 listopada 1883 roku na zebraniu w Cierzniach, ale siedzibę miała w Prusinowie. Na czele stanął Weise. Rachunki prowadził nauczyciel Gehrke. W zarządzie był też Bahr z Prusinowa. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) Pod koniec 1887 roku Weisego zastąpił nauczyciel Wedell z Cierzni. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZQ36YJ3VAS76VWN4GFK35BMZBXNUOH3?issuepage=18) W listopadzie 1900 roku członkowie postanowili kasę rozwiązać. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Dlaczego, nie wiemy.
+Prusinowo, [Rozwory](https://adamzorib.github.io/rozwory/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. Założono ją 14 listopada 1883 roku na zebraniu w Cierzniach, ale siedzibę miała w Prusinowie. Na czele stanął Weise. Rachunki prowadził nauczyciel Gehrke. W zarządzie był też Bahr z Prusinowa. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) Pod koniec 1887 roku Weisego zastąpił nauczyciel Wedell z Cierzni. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZQ36YJ3VAS76VWN4GFK35BMZBXNUOH3?issuepage=18) W listopadzie 1900 roku członkowie postanowili kasę rozwiązać. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Dlaczego, nie wiemy.
 
 ### Spirytus z własnych kartofli
 
-W 1901 roku w Prusinowie powstała spółdzielnia gorzelniana. Jej członkowie chcieli robić spirytus z kartofli, które sami uprawiali. Statut podpisano 17 marca w sąsiedniej Trudnej, po niemiecku Kappe. W czerwcu sąd w Debrznie wpisał spółdzielnię do rejestru, pod numerem pierwszym. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21)
+W 1901 roku w Prusinowie powstała spółdzielnia gorzelniana. Jej członkowie chcieli robić spirytus z kartofli, które sami uprawiali. Statut podpisano 17 marca w sąsiedniej Trudnej, po niemiecku Kappe. W czerwcu sąd w Debrznie wpisał spółdzielnię do rejestru, pod numerem pierwszym. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21)
 
-Na czele stanął Otto Krekeler z Trudnej. W zarządzie byli też dwaj właściciele majątków z [Rozworów](https://adamzorib.github.io/rozwory/), Ernst Hochbaum i Albert Kathke. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) W lutym 1906 roku Kathke odszedł, a do zarządu wszedł Otto Weise z Prusinowa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28)
+Na czele stanął Otto Krekeler z Trudnej. W zarządzie byli też dwaj właściciele majątków z [Rozworów](https://adamzorib.github.io/rozwory/), Ernst Hochbaum i Albert Kathke. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) W lutym 1906 roku Kathke odszedł, a do zarządu wszedł Otto Weise z Prusinowa. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28)
 
 Gorzelnia we wsi działała jeszcze w 1925 roku. Zbierali się w niej wtedy pszczelarze. [88](https://archive.org/details/mab-15/page/n72) [90](https://archive.org/details/mab-15/page/n209) Czy nadal należała do spółdzielni, nie wiemy.
 
 ### Wapno pod łąkami
 
-Wiosną 1902 roku gazeta z Królewca napisała, że na południu Prus Zachodnich znaleziono wapno. Leżało na gruntach Prusinowa, Trudnej i majątku Huta koło Łąkiego. Najwięcej było go chyba pod łąkami w Hucie. Trzy próbki zbadano w Gdańsku, a w Malborku badał je Hennig, nauczyciel w szkole rolniczej. Obaj badacze chwalili znalezisko. Hennig podał, że w próbce było prawie 96 procent wapna. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6)
+Wiosną 1902 roku gazeta z Królewca napisała, że na południu Prus Zachodnich znaleziono wapno. Leżało na gruntach Prusinowa, Trudnej i majątku Huta koło Łąkiego. Najwięcej było go chyba pod łąkami w Hucie. Trzy próbki zbadano w Gdańsku, a w Malborku badał je Hennig, nauczyciel w szkole rolniczej. Obaj badacze chwalili znalezisko. Hennig podał, że w próbce było prawie 96 procent wapna. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6)
 
-Takie wapno miało być dobrym nawozem na pola, którym go brakowało. Na jedną morgę można było dać około trzydziestu cetnarów, czyli półtorej tony. Wiosną 1902 roku wapna jeszcze nie wydobywano. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6) Czy zaczęto później, nie wiemy.
+Takie wapno miało być dobrym nawozem na pola, którym go brakowało. Na jedną morgę można było dać około trzydziestu cetnarów, czyli półtorej tony. Wiosną 1902 roku wapna jeszcze nie wydobywano. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6) Czy zaczęto później, nie wiemy.
 
 ### Jeleń bez poroża
 
-W lutym 1905 roku gazeta z zachodu Niemiec wydrukowała wiadomość pod tytułem „Oszukany myśliwy”. Nadleśniczy z [Lędyczka](https://adamzorib.github.io/ledyczek/), hrabia vom Hagen, zastrzelił w lesie koło Prusinowa wspaniałego jelenia. Poroże miało dwanaście odnóg. Którego dnia to było, gazeta nie podała. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
+W lutym 1905 roku gazeta z zachodu Niemiec wydrukowała wiadomość pod tytułem „Oszukany myśliwy”. Nadleśniczy z [Lędyczka](https://adamzorib.github.io/ledyczek/), hrabia vom Hagen, zastrzelił w lesie koło Prusinowa wspaniałego jelenia. Poroże miało dwanaście odnóg. Którego dnia to było, gazeta nie podała. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
 
 ![„Oszukany myśliwy”](assets/u_jelen1905.webp)
 
-Wiadomość o jeleniu bez poroża. Walder Zeitung, 27 lutego 1905 roku. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
+Wiadomość o jeleniu bez poroża. Walder Zeitung, 27 lutego 1905 roku. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
 
-Hrabia załatwiał potem z leśnikiem wóz w Lędyczku. W tym czasie ktoś odciął jeleniowi wierzch czaszki i zabrał poroże. Do dnia, w którym to pisano, nikogo nie znaleziono. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
+Hrabia załatwiał potem z leśnikiem wóz w Lędyczku. W tym czasie ktoś odciął jeleniowi wierzch czaszki i zabrał poroże. Do dnia, w którym to pisano, nikogo nie znaleziono. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
 
 ### Weise zabiera głos
 
-Na początku grudnia 1910 roku w [Człuchowie](https://adamzorib.github.io/czluchow/#bauernbund1910) zwołał zebranie Bauernbund, związek chłopów. Kto chciał odpowiedzieć mówcy, miał na to dziesięć minut. Ostro sprzeciwił mu się między innymi Weise z Prusinowa, najpewniej Otto. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) Opisała to gazeta, która stała po stronie przeciwników związku.
+Na początku grudnia 1910 roku w [Człuchowie](https://adamzorib.github.io/czluchow/#bauernbund1910) zwołał zebranie Bauernbund, związek chłopów. Kto chciał odpowiedzieć mówcy, miał na to dziesięć minut. Ostro sprzeciwił mu się między innymi Weise z Prusinowa, najpewniej Otto. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) Opisała to gazeta, która stała po stronie przeciwników związku.
 
 ### Obudził ją dym
 
@@ -293,33 +299,33 @@ Oto te nazwiska. Na listach z 1914 roku: August Plantiko. Z 1915 roku: Karl 
 
 Theodor Loriades z 93. rezerwowego pułku piechoty był w 1915 roku ranny na trzech listach. W maju 1918 roku podano, że nie żyje. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
-Weise z 61. rezerwowego pułku piechoty jest na liście z czerwca 1915 roku. [94](https://doi.org/10.5281/zenodo.18330751) Gazeta pisała o tym wcześniej. W listopadzie 1914 roku podała z Debrzna, że 21 października w walce pod Ełkiem zginął Weise, właściciel majątku i porucznik rezerwy. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2) To najpewniej ta sama osoba. Był to Otto z tutejszego majątku. Jego imię podaje nekrolog, który podpisała żona Selma. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8)
-
-![„In einem Gefecht bei Lyck”](assets/u_weise1914.webp)
-
-Po polsku: w walce pod Ełkiem. Wiadomość z Debrzna, po niemiecku Pr. Friedland, z 6 listopada 1914 roku. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2)
+Weise z 61. rezerwowego pułku piechoty jest na liście z czerwca 1915 roku. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej Otto z tutejszego majątku, który zginął już w październiku 1914 roku. Piszemy o nim przy Selmie Weise, jego żonie.
 
 ## 1918–1945 · Ostatnie niemieckie lata
 
 ### Selma Weise
 
-Otto Weise z tutejszego majątku zginął 21 października 1914 roku w walce w powiecie ełckim na Mazurach. Prowadził swoją kompanię. Nazwę miejscowości w nekrologu zastąpiono kropkami. Nekrolog podpisała jego żona Selma. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) Była wdową po raz drugi. Jej pierwszy mąż, nadleśniczy Albert Schultze, też już nie żył. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4)
+Otto Weise z tutejszego majątku był porucznikiem rezerwy. Zginął 21 października 1914 roku w walce pod Ełkiem na Mazurach. Na początku listopada podała to gazeta w wiadomości z Debrzna. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2) Prowadził swoją kompanię. Nazwę miejscowości w nekrologu zastąpiono kropkami. Nekrolog podpisała jego żona Selma. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) Była wdową po raz drugi. Jej pierwszy mąż, nadleśniczy Albert Schultze, też już nie żył. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4)
+
+![„In einem Gefecht bei Lyck”](assets/u_weise1914.webp)
+
+Po polsku: w walce pod Ełkiem. Wiadomość z Debrzna, po niemiecku Pr. Friedland, z 6 listopada 1914 roku. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2)
 
 ![Nekrolog Ottona Weisego](assets/u_nekrolog1914.webp)
 
-Podpisała go żona, „Frau Selma Weise”. Zamiast nazwy miejscowości są kropki. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8)
+Podpisała go żona, „Frau Selma Weise”. Zamiast nazwy miejscowości są kropki. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8)
 
-Majątek miał około 900 mórg, czyli ponad 200 hektarów. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MMCSQUH7LRIHV7UT6PDFY6MK6JU5Z3F?issuepage=4) Dziesięć dni po nekrologu Selma dała ogłoszenie. Szukała starszego rolnika, może dawnego właściciela, który poprowadzi gospodarstwo do końca wojny. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12) Na Wielkanoc 1918 roku ogłosiła zaręczyny najstarszej córki, Gertrud. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4) We wrześniu 1920 roku szukała nauczyciela domowego dla dwóch chłopców. Mieli dziewięć i jedenaście lat. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFBBBC3QUHDMCCJZ3X6FQ7N3FJQH5FGO?issuepage=7)
+Dziesięć dni po nekrologu Selma dała ogłoszenie. Szukała starszego rolnika, może dawnego właściciela, który poprowadzi gospodarstwo do końca wojny. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12) Na Wielkanoc 1918 roku ogłosiła zaręczyny najstarszej córki, Gertrud. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4) We wrześniu 1920 roku szukała nauczyciela domowego dla dwóch chłopców. Mieli dziewięć i jedenaście lat. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFBBBC3QUHDMCCJZ3X6FQ7N3FJQH5FGO?issuepage=7)
 
 ### Od ogona do łabędzia
 
-Albert Friedrich Schwanz był murarzem w Prusinowie. Tu się też urodził, 18 czerwca 1889 roku. Jego nazwisko znaczy po niemiecku „ogon”. 1 lutego 1921 roku minister sprawiedliwości pozwolił mu nazywać się Schwan, czyli „łabędź”. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6)
+Albert Friedrich Schwanz był murarzem w Prusinowie. Tu się też urodził, 18 czerwca 1889 roku. Jego nazwisko znaczy po niemiecku „ogon”. 1 lutego 1921 roku minister sprawiedliwości pozwolił mu nazywać się Schwan, czyli „łabędź”. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6)
 
 ![Schwanz, odtąd Schwan](assets/u_schwan1921.webp)
 
-Ogłoszenie o nowym nazwisku murarza z Prusinowa. Deutscher Reichsanzeiger, 11 lutego 1921 roku. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6)
+Ogłoszenie o nowym nazwisku murarza z Prusinowa. Deutscher Reichsanzeiger, 11 lutego 1921 roku. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6)
 
-Tego samego dnia, pod tym samym numerem sprawy, nowe nazwisko dostał Johann Friedrich Schwanz. Był w Prusinowie robotnikiem dniówkowym. Miał 63 lata i pochodził z Trudnej. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8) Możliwe, że to ojciec i syn, ale gazeta tego nie mówi. Pół roku wcześniej nazwisko Schwanz zmienili też czterej mężczyźni z okolic Człuchowa. Pisze o tym [kronika Kołdowa](https://adamzorib.github.io/koldowo/#nazwisko1920).
+Tego samego dnia, pod tym samym numerem sprawy, nowe nazwisko dostał Johann Friedrich Schwanz. Był w Prusinowie robotnikiem dniówkowym. Miał 63 lata i pochodził z Trudnej. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8) Możliwe, że to ojciec i syn, ale gazeta tego nie mówi. Pół roku wcześniej nazwisko Schwanz zmienili też czterej mężczyźni z okolic Człuchowa. Pisze o tym [kronika Kołdowa](https://adamzorib.github.io/koldowo/#nazwisko1920).
 
 ### Zebranie w gorzelni
 
@@ -329,7 +335,7 @@ Dawno po odejściu nauczyciela Gehrkego pszczelarze z Prusinowa i okolicy też
 
 ### Spółka od prądu
 
-W lutym 1926 roku urzędowa gazeta ogłosiła, że w Prusinowie jest spółdzielnia elektryczna. Miała zbudować sieć elektryczną we wsi, kupować prąd i rozdzielać go między gospodarstwa. Chciała też mieć wspólne maszyny rolnicze. Pod wpisem sądu w Debrznie stoi styczeń 1925 roku, przy statucie też. Możliwe, że to pomyłka i chodziło o 1926 rok. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19) Kiedy we wsi zapaliło się pierwsze światło, nie wiemy.
+W lutym 1926 roku urzędowa gazeta ogłosiła, że w Prusinowie jest spółdzielnia elektryczna. Miała zbudować sieć elektryczną we wsi, kupować prąd i rozdzielać go między gospodarstwa. Chciała też mieć wspólne maszyny rolnicze. Pod wpisem sądu w Debrznie stoi styczeń 1925 roku, przy statucie też. Możliwe, że to pomyłka i chodziło o 1926 rok. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19) Kiedy we wsi zapaliło się pierwsze światło, nie wiemy.
 
 ### Siedemdziesięcioro pięcioro dzieci
 
@@ -341,19 +347,19 @@ Prützenwalde na mapie 1∶25 000. Rzeka na południu to dzisiejsza Debrzynka. 
 
 ### Dwie wersje jednej niedzieli
 
-3 kwietnia 1932 roku na majątku w Prusinowie zebrali się ludzie z SA, czyli z bojówek Hitlera. Co tam robili, opisano na dwa sposoby. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
+3 kwietnia 1932 roku na majątku w Prusinowie zebrali się ludzie z SA, czyli z bojówek Hitlera. Co tam robili, opisano na dwa sposoby. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
 
-Pierwszy opis wydrukował „Vorwärts”, gazeta socjaldemokratów, przeciwników nazistów. Według niej przyjechało około pięciuset ludzi z północnej części prowincji. Wieziono ich motocyklami, ciężarówkami i autami, bez zezwolenia. Opróżniono dla nich dużą stodołę. Straże pilnowały, żeby nikt obcy nie wszedł. We wsi do późnej nocy było słychać komendy i werble. Sprawdzano podobno, czy ci ludzie nadają się na „Ernstfall”, czyli do prawdziwej walki. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2)
+Pierwszy opis wydrukował „Vorwärts”, gazeta socjaldemokratów, przeciwników nazistów. Według niej przyjechało około pięciuset ludzi z północnej części prowincji. Wieziono ich motocyklami, ciężarówkami i autami, bez zezwolenia. Opróżniono dla nich dużą stodołę. Straże pilnowały, żeby nikt obcy nie wszedł. We wsi do późnej nocy było słychać komendy i werble. Sprawdzano podobno, czy ci ludzie nadają się na „Ernstfall”, czyli do prawdziwej walki. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2)
 
-Drugą wersję przysłał poseł Kasche, który dowodził tu SA. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) Gazeta wydrukowała ją w czerwcu. Kasche powołał się na prawo prasowe. Pisał, że spotkały się tylko oddziały z powiatu człuchowskiego. Ciężarówek, straży i werbli nie było, a ludzie mieli zwykłe sportowe ubrania. Przyznał, że sprawdzano ich „wyszkolenie polityczne i sportowe”. Potwierdził też, że na majątku, u krewnych, mieszka dowódca SA Marx. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
+Drugą wersję przysłał poseł Kasche, który dowodził tu SA. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) Gazeta wydrukowała ją w czerwcu. Kasche powołał się na prawo prasowe. Pisał, że spotkały się tylko oddziały z powiatu człuchowskiego. Ciężarówek, straży i werbli nie było, a ludzie mieli zwykłe sportowe ubrania. Przyznał, że sprawdzano ich „wyszkolenie polityczne i sportowe”. Potwierdził też, że na majątku, u krewnych, mieszka dowódca SA Marx. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
 
-Kto mówił prawdę, nie wiemy. Według „Vorwärts” majątek należał do pani Weise. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) Czy była to Selma, gazeta nie podaje.
+Kto mówił prawdę, nie wiemy. Według „Vorwärts” majątek należał do pani Weise. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) Czy była to Selma, gazeta nie podaje.
 
 ### Mur pod ochroną
 
-25 kwietnia 1939 roku władze uznały kamienny mur wokół cmentarza za pomnik przyrody. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo-cmentarz.html) Cztery miesiące później zaczęła się wojna.
+25 kwietnia 1939 roku władze uznały kamienny mur wokół cmentarza za pomnik przyrody. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo-cmentarz.html)
 
-### Luty 1945
+### Wojsko radzieckie we wsi
 
 Radzieccy żołnierze zajęli Prusinowo 24 lutego 1945 roku. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Następnego dnia wieś wymienił komunikat wojenny z Moskwy. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Relacji mieszkańców o tamtych dniach nie znaleźliśmy.
 
@@ -365,19 +371,23 @@ We wrześniu 1947 roku w Prusinowie mieszkało 48 rodzin polskich i 32 ukrai�
 
 Uczniowie z Debrzna mieli w szkolnym zbiorze znaczków pismo z tamtych lat. Jeden z gospodarzy z Prusinowa dowiadywał się z niego, że może odebrać swoje zwierzęta na stacji. Stacja nazywała się w piśmie „Słuchów”, a miasto na pieczęci „Frydląd”. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) Chodziło o Człuchów i Debrzno. Na tej samej kartce ktoś przybił już stempel „Człuchów”. Kolej pisała inaczej niż poczta. Nazwy dopiero ustalano. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
 
-W lipcu 1948 roku kościół był już poświęcony dla katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) Dziś ma wezwanie Matki Boskiej Królowej Polski. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+W lipcu 1948 roku kościół był już poświęcony dla katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) Dziś ma wezwanie Matki Boskiej Królowej Polski. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) Od 25 stycznia 1974 roku Prusinowo było parafią, ale ksiądz mieszkał w Lędyczku. 13 września 1980 roku parafia przeszła do Lędyczka. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
-### Rozsady
+### Spółdzielnia i gromada
 
-W 1953 roku we wsi założono spółdzielnię produkcyjną. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) Wiosną 1968 roku kobiety z Prusinowa miały hodować pod szkłem rozsady warzyw: kapusty, kalafiorów i pomidorów. Dostawały je gospodynie, które brały udział w konkursie na najlepszy ogród. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68093) Rok później w szkole wybuchł pożar. Winny był komin. Ogień szybko ugaszono. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966)
+W 1953 roku we wsi założono spółdzielnię produkcyjną. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) Od 1954 roku Prusinowo i Rozwory należały do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) Cierznie. [50](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W 1961 roku ją zniesiono i obie wsie trafiły do Debrzna. [51](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
 ### Tokarz
 
 W marcu 1966 roku dziewczyna z Prusinowa zapytała gazetę, gdzie może się dalej uczyć. Redakcja wskazała szkołę zawodową w Człuchowie. Były tam trzy kierunki: mechanik maszyn rolniczych, ślusarz i tokarz. Radziła wybrać ostatni, bo w zawodach „kobiecych” było mało miejsc. „Z decyzją nie można czekać”, dodała. Podania przyjmowano do 30 marca. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66174) Co wybrała dziewczyna, nie wiemy.
 
-### Woda i książki
+### Rozsady i pożar w szkole
 
-Od 1954 roku Prusinowo i Rozwory należały do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) Cierznie. [50](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W 1961 roku ją zniesiono i obie wsie trafiły do Debrzna. [51](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) W marcu 1985 roku gazeta pisała, że wodociąg w Prusinowie jest dopiero w planach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) Działał za to punkt biblioteczny. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) Do 1988 roku zmeliorowano też tutejsze pola. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+Wiosną 1968 roku kobiety z Prusinowa miały hodować pod szkłem rozsady warzyw: kapusty, kalafiorów i pomidorów. Dostawały je gospodynie, które brały udział w konkursie na najlepszy ogród. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68093) Rok później w szkole wybuchł pożar. Winny był komin. Ogień szybko ugaszono. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966)
+
+### Bez wodociągu
+
+W marcu 1985 roku gazeta pisała, że wodociąg w Prusinowie jest dopiero w planach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) Działał za to punkt biblioteczny. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) Do 1988 roku zmeliorowano też tutejsze pola. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
 
 ### Kilogram borowików
 
@@ -393,13 +403,15 @@ Gazeta zauważyła coś, o czym sołtys nie wspomniał: „We wsi wyróżnia si
 
 W 2002 roku straże z całej gminy [Debrzno](https://adamzorib.github.io/debrzno/) po raz pierwszy ćwiczyły razem. Na miejsce wybrano kościół w Prusinowie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
 
-W 2004 roku gmina budowała wodociąg z Prusinowa w stronę Buszkowa. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Dziewiętnaście lat wcześniej wodociąg w Prusinowie był dopiero w planach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) Kiedy woda popłynęła w samej wsi, nie wiemy.
+### Wodociąg i kanalizacja
+
+W 2004 roku gmina budowała wodociąg z Prusinowa w stronę Buszkowa. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) W 1985 roku wodociąg w Prusinowie był dopiero w planach. Kiedy woda popłynęła w samej wsi, nie wiemy.
 
 W grudniu 2009 roku gmina planowała we wsi kanalizację, w ciągu dwóch następnych lat. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Czy powstała, nie wiemy.
 
-### Od centrum w lewo
+### Wieś w 2010 roku
 
-W sierpniu 2010 roku gazeta znowu pytała tego samego sołtysa. Mieszkańców było 164. Na remont czekało trzysta metrów drogi, od skrzyżowania w lewo. Świetlica miała już nowy dach. W środku wsi stanął krzyż. Autobus przyjeżdżał dwa razy dziennie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+W sierpniu 2010 roku gazeta znowu pytała sołtysa, który w 2001 roku nie miał się czym pochwalić. Mieszkańców było 164. Na remont czekało trzysta metrów drogi, od skrzyżowania w lewo. Świetlica miała już nowy dach. W środku wsi stanął krzyż. Autobus przyjeżdżał dwa razy dziennie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
 „To cicha i spokojna wieś”, powiedział sołtys. „Bardzo fajnie jest latem”. Las zajmuje tu ponad dwie piąte ziemi. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
@@ -431,7 +443,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 IV 1824** — Dekret z cennikiem pastora. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
-**26 III 1848** — Pięciu mieszkańców podpisuje list o prawie wyborczym. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+**26 III 1848** — Pięciu mieszkańców podpisuje list o prawie wyborczym. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
 
 **VIII–IX 1848** — Ludwig Bordt pożycza państwu 31 łutów srebra. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2)
 
@@ -439,59 +451,41 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 XII 1866** — Fritz Görtz zamienia gospodarstwo na majątek na Śląsku. [21](https://www.digitale-sammlungen.de/de/view/bsb10001603?page=501)
 
-**9 XII 1869** — Wyprzedaż dobytku Theodora Buchholza. [73](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462)
-
 **VI 1874** — Kannenberg zostaje naczelnikiem okręgu. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1)
 
 **9 XI 1880** — Doktor Carl wyjmuje igłę obok serca. [25](https://www.digitale-sammlungen.de/de/view/bsb11460818?page=141)
 
-**14 XI 1883** — Powstaje wspólna kasa pożyczkowa z siedzibą w Prusinowie. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14)
+**14 XI 1883** — Powstaje wspólna kasa pożyczkowa z siedzibą w Prusinowie. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14)
 
 **13 VIII 1887** — Botanik Caspary zbiera rośliny. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 **IV 1888** — Gazeta pisze o spadku z Węgier dla robotnika N. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2)
 
-**24 I 1889** — Rolnicy z Prusinowa, Cierzni i Lędyczka mają razem kupować nawozy. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
-
-**7 I 1890** — Berlińska gazeta odpowiada na pytania o polowanie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6)
+**24 I 1889** — Rolnicy z Prusinowa, Cierzni i Lędyczka mają razem kupować nawozy. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 **jesień 1891** — Zawala się ziemianka przy budowie szosy. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
-**28 III 1893** — Statut mleczarni w Trudnej. W zarządzie jest Theodor Weise. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24)
+**28 III 1893** — Statut mleczarni w Trudnej. W zarządzie jest Theodor Weise. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24)
 
-**X 1893** — Weise sprzedaje wirówkę do mleka. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13)
+**1894** — Parafia postanawia, że nowy kościół stanie w Prusinowie. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399)
 
 **1896** — Prośba w gazecie: „Pomóżcie nam zbudować kościół!”. [33](https://archive.org/details/diechristlichewe0010vari)
 
-**VI 1897** — Medal dla Weisego za źrebicę. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
-
 **X 1898** — Pożegnanie nauczyciela Gehrkego. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
 
-**18 VI 1899** — Zapowiedziana kolekta w Toruniu na kościół w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2)
-
-**VI 1899** — Gazeta podaje, że władze Kościoła dały na budowę 3000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3)
-
-**I 1900** — Gazeta podaje dwa dary na budowę, 800 i 750 marek. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_011_260110/page/n1)
+**VI 1899** — Gazeta podaje, że władze Kościoła dały na budowę 3000 marek. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3)
 
 **7 VI 1900** — Kamień węgielny. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
 **XI 1900** — Trzy wsie rozwiązują wspólną kasę. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1)
 
-**XII 1900** — Gazeta: kościół stoi w stanie surowym. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4)
-
-**17 III 1901** — Statut spółdzielczej gorzelni. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21)
+**17 III 1901** — Statut spółdzielczej gorzelni. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21)
 
 **24 IX 1901** — Zapowiedziany dzień poświęcenia kościoła. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672)
 
-**IV 1902** — Gazeta z Królewca pisze o wapnie na gruntach Prusinowa. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6)
+**IV 1902** — Gazeta z Królewca pisze o wapnie na gruntach Prusinowa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6)
 
-**II 1905** — Gazeta pisze o jeleniu, któremu ukradziono poroże. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
-
-**III 1907** — Gazeta: państwowe lasy kupiły majątek Wusters, dziś Ostrza. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6)
-
-**I 1909** — Weise szuka pomocnika. Mile widziany język polski. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4)
-
-**XII 1910** — Weise przemawia na zebraniu w Człuchowie. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9)
+**II 1905** — Gazeta pisze o jeleniu, któremu ukradziono poroże. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
 
 **III 1912** — Nocny pożar u Eduarda Schulza. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4)
 
@@ -499,17 +493,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
 
-**14 XI 1914** — Selma Weise szuka kierownika majątku na czas wojny. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12)
+**21 X 1914** — Otto Weise, właściciel majątku, ginie pod Ełkiem. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8)
 
-**1 II 1921** — Dwaj mężczyźni zmieniają nazwisko Schwanz na Schwan. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6) [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8)
+**1 II 1921** — Dwaj mężczyźni zmieniają nazwisko Schwanz na Schwan. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6) [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8)
 
-**12 VII 1925** — Na zebranie pszczelarzy przychodzi za mało ludzi. [91](https://archive.org/details/mab-15/page/n278)
-
-**II 1926** — Gazeta urzędowa ogłasza spółdzielnię elektryczną. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19)
+**II 1926** — Gazeta urzędowa ogłasza spółdzielnię elektryczną. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19)
 
 **1927** — Szkoła ma 75 uczniów. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
-**3 IV 1932** — Zjazd SA na majątku. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
+**3 IV 1932** — Zjazd SA na majątku. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
 
 **25 IV 1939** — Mur cmentarza pod ochroną. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo-cmentarz.html)
 
@@ -517,13 +509,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 48 rodzin polskich i 32 ukraińskie. [48](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**III 1966** — Gazeta radzi dziewczynie z Prusinowa: zostań tokarzem. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66174)
+**VII 1948** — Kościół jest już poświęcony dla katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+
+**1953** — Powstaje spółdzielnia produkcyjna. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796)
+
+**1954** — Prusinowo trafia do gromady Cierznie. [50](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
+**1969** — Pożar w szkole. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966)
 
 **25 I 1974** — Prusinowo zostaje parafią. Ksiądz mieszka w Lędyczku. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
 **13 IX 1980** — Parafia przechodzi do Lędyczka. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
-
-**VIII 2000** — Gazeta pisze o grzybiarzach koło Prusinowa. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875)
 
 **19 I 2001** — Reporter pyta sołtysa, z czego jest dumny. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
 
@@ -587,6 +583,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Bahr** — gospodarz, od niego ruszył pochód w 1900 roku
 
 **Weise** — właściciel majątku, naczelnik okręgu w 1891 roku
+
+**Kannenberg** — pierwszy naczelnik okręgu, 1874 rok
 
 **Otto i Johannes Weise** — synowie właściciela majątku
 
@@ -1009,115 +1007,112 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
    S. 7: plan kanalizacji Rozwór i Prusinowa w kolejnych dwóch latach. — Tekst rozpoznany maszynowo · XII 2026
 
-104. [„Deutsche Tageszeitung”, 22 XII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MMCSQUH7LRIHV7UT6PDFY6MK6JU5Z3F?issuepage=4) · DE  
-   S. 4: ogłoszenie Weisego: majątek ma 900 mórg — Odczyt ze skanu · XII 2026
-
-105. [„Deutsche Tageszeitung”, 4 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) · DE  
+104. [„Deutsche Tageszeitung”, 4 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) · DE  
    S. 8: nekrolog Ottona Weisego, podpisany przez żonę Selmę — Odczyt ze skanu · XII 2026
 
-106. [„Deutsche Tageszeitung”, 14 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12) · DE  
+105. [„Deutsche Tageszeitung”, 14 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12) · DE  
    S. 12: Selma Weise szuka kierownika majątku na czas wojny — Odczyt ze skanu · XII 2026
 
-107. [„Deutsche Tageszeitung”, 3 IV 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4) · DE  
+106. [„Deutsche Tageszeitung”, 3 IV 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4) · DE  
    S. 4: zaręczyny Gertrud Schultze i Artura Volla — Odczyt ze skanu · XII 2026
 
-108. [„Tägliche Rundschau”, 10 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFBBBC3QUHDMCCJZ3X6FQ7N3FJQH5FGO?issuepage=7) · DE  
+107. [„Tägliche Rundschau”, 10 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFBBBC3QUHDMCCJZ3X6FQ7N3FJQH5FGO?issuepage=7) · DE  
    S. 7: pani Weise szuka nauczyciela domowego — Odczyt ze skanu · XII 2026
 
-109. [„Deutscher Reichsanzeiger”, 9 II 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19) · DE  
+108. [„Deutscher Reichsanzeiger”, 9 II 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19) · DE  
    S. 19: wpis spółdzielni elektrycznej i maszynowej w Prützenwalde — Odczyt ze skanu · XII 2026
 
-110. [„Vorwärts”, 7 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) · DE  
+109. [„Vorwärts”, 7 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) · DE  
    S. 2: „Wann hört das auf?”, artykuł gazety socjaldemokratów o apelu SA — Odczyt ze skanu · XII 2026
 
-111. [„Vorwärts”, 11 VI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3) · DE  
+110. [„Vorwärts”, 11 VI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3) · DE  
    S. 3: sprostowanie posła Kaschego — Odczyt ze skanu · XII 2026
 
-112. [Berlinische Nachrichten, 3 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) · DE  
+111. [Berlinische Nachrichten, 3 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) · DE  
    list z powiatu człuchowskiego z 26 marca 1848 roku w sprawie prawa wyborczego, z podpisami — Odczyt ze skanu · XII 2026
 
-113. [Vossische Zeitung, Berlin, 1 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) · DE  
+112. [Vossische Zeitung, Berlin, 1 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) · DE  
    ten sam list w drugiej berlińskiej gazecie, niektóre nazwiska inaczej — Odczyt ze skanu · XII 2026
 
-114. [Amtsblatt der Regierung zu Marienwerder, 1828](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85) · DE  
+113. [Amtsblatt der Regierung zu Marienwerder, 1828](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85) · DE  
    wypłaty dla pogorzelców, wśród nich dzierżawca Kath — Tekst rozpoznany maszynowo · XII 2026
 
-115. [National-Zeitung, Berlin, 10 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IQ2G5VQW7OBJKNMB3UGRYTS5RRP4WBQV?issuepage=1) · DE  
+114. [National-Zeitung, Berlin, 10 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IQ2G5VQW7OBJKNMB3UGRYTS5RRP4WBQV?issuepage=1) · DE  
    prawo wyborcze z kwietnia 1848 roku, paragraf 1 — Odczyt ze skanu · XII 2026
 
-116. [Breslauer Zeitung, 9 V 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) · DE  
+115. [Breslauer Zeitung, 9 V 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) · DE  
    warunki dobrowolnej pożyczki państwowej na pięć procent — Odczyt ze skanu · XII 2026
 
-117. [Berliner Abendpost, 7 I 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6) · DE  
+116. [Berliner Abendpost, 7 I 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6) · DE  
    S. 6: odpowiedź redakcji dla „Jagdonkel” z Prützenwalde. — Odczyt ze skanu · XII 2026
 
-118. [Bautzener Nachrichten, 27 VI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLZIG22DR64W7DBZR7GVQUENG2NUTZUK?issuepage=5) · DE  
+117. [Bautzener Nachrichten, 27 VI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLZIG22DR64W7DBZR7GVQUENG2NUTZUK?issuepage=5) · DE  
    S. 5: zjazd Towarzystwa Gustawa Adolfa we Frankenbergu. Mówi pastor Müller z Lędyczka. — Odczyt ze skanu · XII 2026
 
-119. [Der Reichsbote, 16 VI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3) · DE  
+118. [Der Reichsbote, 16 VI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3) · DE  
    S. 3: 3000 marek na budowę kościoła. Nazwa z błędem: „Trützenwalde im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
 
-120. [Dresdner Journal, 22 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MORCYFSLJGRMG4BZIL45PGJU2USOBJ?issuepage=6) · DE  
+119. [Dresdner Journal, 22 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MORCYFSLJGRMG4BZIL45PGJU2USOBJ?issuepage=6) · DE  
    S. 6: zjazd w Zwickau, 5500 marek dla trzech gmin. — Odczyt ze skanu · XII 2026
 
-121. [Deutscher Reichsanzeiger, 26 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) · DE  
+120. [Deutscher Reichsanzeiger, 26 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) · DE  
    S. 21: sąd w Debrznie wpisuje spółdzielnię gorzelnianą z Prützenwalde. — Odczyt ze skanu · XII 2026
 
-122. [Deutscher Reichsanzeiger, 27 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28) · DE  
+121. [Deutscher Reichsanzeiger, 27 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28) · DE  
    S. 28: zmiana w zarządzie gorzelni, Otto Weise zamiast Alberta Kathkego. — Odczyt ze skanu · XII 2026
 
-123. [Königsberger Hartungsche Zeitung, 30 IV 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6) · DE  
+122. [Königsberger Hartungsche Zeitung, 30 IV 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6) · DE  
    S. 6: złoża wapna w Prützenwalde, Kappe i Hütte. — Odczyt ze skanu · XII 2026
 
-124. [Deutscher Reichsanzeiger, 16 IX 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24) · DE  
+123. [Deutscher Reichsanzeiger, 16 IX 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24) · DE  
    S. 24: statut spółdzielczej mleczarni w Kappe z 28 marca 1893 roku. W zarządzie jest Theodor Weise. — Odczyt ze skanu · XII 2026
 
-125. [Deutscher Reichsanzeiger, 13 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OYFVVUFVC6BDA6SWTUI546CVL4EYT2?issuepage=29) · DE  
+124. [Deutscher Reichsanzeiger, 13 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OYFVVUFVC6BDA6SWTUI546CVL4EYT2?issuepage=29) · DE  
    S. 29: mleczarnia w Kappe ma prowadzić także piekarnię parową. — Odczyt ze skanu · XII 2026
 
-126. [Deutscher Reichsanzeiger, 2 VIII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZSDVSO2SMWWIP4KNQEDYAS66PGSZSGYH?issuepage=18) · DE  
+125. [Deutscher Reichsanzeiger, 2 VIII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZSDVSO2SMWWIP4KNQEDYAS66PGSZSGYH?issuepage=18) · DE  
    S. 18: Otto Weise w zarządzie mleczarni w Kappe na miejsce zmarłego Theodora. — Odczyt ze skanu · XII 2026
 
-127. [Deutsche Tageszeitung, 17 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6FQ4DBLNR45WYHAC6LXNE4RR5N5ZMGUQ?issuepage=8) · DE  
+126. [Deutsche Tageszeitung, 17 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6FQ4DBLNR45WYHAC6LXNE4RR5N5ZMGUQ?issuepage=8) · DE  
    S. 8: nekrolog Ottona Weisego od spółdzielczej mleczarni i piekarni w Kappe. — Odczyt ze skanu · XII 2026
 
-128. [Walder Zeitung, 27 II 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6) · DE  
+127. [Walder Zeitung, 27 II 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6) · DE  
    S. 6: „Der geprellte Jägersmann”, czyli „Oszukany myśliwy”. — Odczyt ze skanu · XII 2026
 
-129. [Berliner Tageblatt, 15 VIII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) · DE  
+128. [Berliner Tageblatt, 15 VIII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) · DE  
    S. 21: Weise z Prützenwalde kupuje Neufeld. — Odczyt ze skanu · XII 2026
 
-130. [Deutscher Reichsanzeiger, 11 II 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6) · DE  
+129. [Deutscher Reichsanzeiger, 11 II 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6) · DE  
    S. 6: nowe nazwisko murarza Alberta Friedricha Schwanza. — Odczyt ze skanu · XII 2026
 
-131. [Deutscher Reichsanzeiger, 21 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8) · DE  
+130. [Deutscher Reichsanzeiger, 21 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8) · DE  
    S. 8: nowe nazwisko robotnika Johanna Friedricha Schwanza. — Odczyt ze skanu · XII 2026
 
-132. [Deutscher Reichsanzeiger, 15 X 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21) · DE  
+131. [Deutscher Reichsanzeiger, 15 X 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21) · DE  
    S. 21, sąd w Białym Borze, 10 X 1913: do zarządu gorzelni w Neufeld wszedł Hans Weise z Neufeld. — Odczyt ze skanu · XII 2026
 
-133. [Deutscher Reichsanzeiger, 12 XII 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) · DE  
+132. [Deutscher Reichsanzeiger, 12 XII 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) · DE  
    S. 14: wpis kasy pożyczkowej dla Prusinowa, Cierzni i Rozworów, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
 
-134. [Deutscher Reichsanzeiger, 18 I 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZQ36YJ3VAS76VWN4GFK35BMZBXNUOH3?issuepage=18) · DE  
+133. [Deutscher Reichsanzeiger, 18 I 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZQ36YJ3VAS76VWN4GFK35BMZBXNUOH3?issuepage=18) · DE  
    S. 18: nowym przewodniczącym kasy jest nauczyciel Wedell z Cierzni, wpis z 30 XII 1887. — Odczyt ze skanu · XII 2026
 
-135. [Deutsche Tageszeitung, 4 I 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI44L4XBED6G3ZUV22EIJCOPMPGNYKFX?issuepage=6) · DE  
+134. [Deutsche Tageszeitung, 4 I 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI44L4XBED6G3ZUV22EIJCOPMPGNYKFX?issuepage=6) · DE  
    S. 6: Weise znowu szuka pomocnika. O języku polskim nie pisze. — Odczyt ze skanu · XII 2026
 
-136. [Deutsche Tageszeitung, 15 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPH7KSG6KFSED76PXBETJICGCCG7OZFQ?issuepage=11) · DE  
+135. [Deutsche Tageszeitung, 15 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPH7KSG6KFSED76PXBETJICGCCG7OZFQ?issuepage=11) · DE  
    S. 11: Selma Weise szuka kogoś na miejsce poległego męża. Zgłoszenia przyjmuje Weise w Neufeld koło Białego Boru. — Odczyt ze skanu · XII 2026
 
-137. [Deutsche Tageszeitung, 22 I 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4) · DE  
+136. [Deutsche Tageszeitung, 22 I 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4) · DE  
    S. 4: Weise z Prusinowa szuka młodego rolnika do pomocy. — Odczyt ze skanu · XII 2026
 
-138. [Norddeutsche Allgemeine Zeitung, 14 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6) · DE  
+137. [Norddeutsche Allgemeine Zeitung, 14 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6) · DE  
    S. 6: państwowe lasy kupują majątek Wusters koło Lędyczka. — Odczyt ze skanu · XII 2026
 
-139. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+138. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników, w czwartym Landeck, Peterswalde i Prützenwalde. — Odczyt ze skanu · XII 2026
 
-140. [Deutsche Tageszeitung, 11 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) · DE  
+139. [Deutsche Tageszeitung, 11 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) · DE  
    S. 9: zebranie związku Bauernbund w Człuchowie. Wśród mówców Weise z Prützenwalde. Gazeta stała po stronie przeciwników związku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
