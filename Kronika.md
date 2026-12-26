@@ -105,9 +105,23 @@ Stałej daniny na pastora Prusinowo nie płaciło. Inne wsie dawały mu co roku 
 
 Dekret z opłatami za chrzest, ślub, wpis zgonu i odwiedziny chorego. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
+### Pięć podpisów
+
+Wiosną 1848 roku Prusy miały dostać nowe prawo wyborcze. 26 marca ludzie z powiatu człuchowskiego napisali w tej sprawie do gazet w Berlinie. Odpowiadali na wezwanie władz Wrocławia, żeby powiedzieć królowi, czego chce kraj. Chcieli, żeby król ustalił to prawo razem ze zjednoczonym sejmem, czyli zjazdem przedstawicieli wszystkich prowincji. Protestowali przeciw temu, żeby wydano je od razu, bez rady sejmu. O tym, kto ma głosować, list nie mówi. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13)
+
+![„Unser Wunsch ist”](assets/u_list1848.webp)
+
+Po polsku: nasze życzenie jest takie. Koniec listu i podpisy z Lędyczka i Prusinowa, berlińska gazeta z 3 kwietnia 1848 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+
+Dwa tygodnie później król wydał prawo wyborcze. Najpierw wysłuchał zjednoczonego sejmu. Głosować mógł Prusak, który skończył 24 lata, jeśli od pół roku mieszkał w gminie i nie żył z zasiłku dla ubogich. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IQ2G5VQW7OBJKNMB3UGRYTS5RRP4WBQV?issuepage=1)
+
+Z Prusinowa podpisało się pięciu ludzi: sołtysi Falkenberg i Kuchenbecker, dzierżawca wieczysty Kath oraz gospodarze Carl Roß i Wilhelm Müller. Dzierżawca wieczysty mógł zostawić ziemię dzieciom, ale płacił za nią stały czynsz. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) Są też podpisy z [Cierzni](https://adamzorib.github.io/cierznie/), [Rozworów](https://adamzorib.github.io/rozwory/) i [Lędyczka](https://adamzorib.github.io/ledyczek/), a także władz miasta Czarne i właścicieli majątków. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+
+Sołtys o nazwisku Kuchenbecker był tu już w 1766 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=168) Czy to ta sama rodzina, nie wiemy. W 1828 roku dzierżawca Kath z Prusinowa dostał pieniądze po pożarze. [114](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85) Możliwe, że to ten sam człowiek.
+
 ### Srebro dla państwa
 
-Latem 1848 roku państwo pruskie zbierało od mieszkańców dobrowolne datki na swoje wydatki. Urząd w Kwidzynie drukował listy darczyńców. Jedni dawali pieniądze, inni złoto i srebro. Pod numerem 756 zapisano gospodarza Ludwiga Bordta z Prusinowa. Oddał 31 łutów srebra, czyli prawie pół kilograma. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2) Czy były to monety, łyżki czy guziki, lista nie mówi.
+Latem 1848 roku państwo pruskie potrzebowało pieniędzy. Brało od mieszkańców dobrowolną pożyczkę i obiecywało pięć procent rocznie. Oddać dług musiało dopiero po dziesięciu latach. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) Urząd w Kwidzynie drukował listy tych, którzy coś wpłacili. Jedni dawali pieniądze, inni złoto i srebro. Pod numerem 756 zapisano gospodarza Ludwiga Bordta z Prusinowa. Oddał 31 łutów srebra, czyli prawie pół kilograma. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2) Czy były to monety, łyżki czy guziki, lista nie mówi.
 
 ![Numer 756](assets/srebro1848.webp)
 
@@ -355,7 +369,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 IV 1824** — Dekret z cennikiem pastora. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
-**VIII–IX 1848** — Ludwig Bordt oddaje państwu 31 łutów srebra. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2)
+**26 III 1848** — Pięciu mieszkańców podpisuje list o prawie wyborczym. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+
+**VIII–IX 1848** — Ludwig Bordt pożycza państwu 31 łutów srebra. [72](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2)
 
 **4 IX 1860** — Gazeta zapowiada licytację gospodarstwa Petersa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565496)
 
@@ -472,7 +488,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Fritz Görtz** — wyjechał na Śląsk w 1866 roku
 
-**Ludwig Bordt** — gospodarz, oddał srebro w 1848 roku
+**Ludwig Bordt** — gospodarz, pożyczył państwu srebro w 1848 roku
+
+**Falkenberg i Kuchenbecker** — sołtysi, podpisali list w 1848 roku
 
 **Theodor Buchholz** — jego dobytek wystawiono na aukcji w 1869 roku
 
@@ -806,7 +824,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Przebieg drogi margrabiów; Prutzenwalde z 1374 roku to Prützenwalde na wschód od Landeck. Autor zaznacza, że dokument nie jest zupełnie pewny, ale w tej sprawie mu ufa. — Odczyt ze skanu · XII 2026
 
 72. [Amts-Blatt der Königlichen Regierung zu Marienwerder nr 36, IX 1848, s. 226–227](https://archive.org/details/pbc.gda.pl.Nr_036_74983/page/n2) · DE  
-   Dobrowolne datki na potrzeby państwa, 27 VIII – 2 IX 1848: „756. Hofbes. Hrn. Ludwig Bordt in Prützenwalde 31 Lth. Silber”. — Odczyt ze skanu · XII 2026
+   Dobrowolna pożyczka na potrzeby państwa, 27 VIII – 2 IX 1848: „756. Hofbes. Hrn. Ludwig Bordt in Prützenwalde 31 Lth. Silber”. — Odczyt ze skanu · XII 2026
 
 73. [Druga Beilage do Oeffentlicher Anzeiger nr 47, Marienwerder, 24 XI 1869](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462) · DE  
    Aukcja u Theodora Buchholza, Abbau Prützenwalde, 9 XII 1869, godz. 13: meble, 4 cielęta, 2 źrebięta, byk, 2 świnie, 45 000 „Kalksteine”. — Tekst rozpoznany maszynowo · XII 2026
@@ -924,6 +942,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [„Vorwärts”, 11 VI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3) · DE  
    S. 3: sprostowanie posła Kaschego — Odczyt ze skanu · XII 2026
+
+112. [Berlinische Nachrichten, 3 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) · DE  
+   list z powiatu człuchowskiego z 26 marca 1848 roku w sprawie prawa wyborczego, z podpisami — Odczyt ze skanu · XII 2026
+
+113. [Vossische Zeitung, Berlin, 1 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) · DE  
+   ten sam list w drugiej berlińskiej gazecie, niektóre nazwiska inaczej — Odczyt ze skanu · XII 2026
+
+114. [Amtsblatt der Regierung zu Marienwerder, 1828](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=85) · DE  
+   wypłaty dla pogorzelców, wśród nich dzierżawca Kath — Tekst rozpoznany maszynowo · XII 2026
+
+115. [National-Zeitung, Berlin, 10 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IQ2G5VQW7OBJKNMB3UGRYTS5RRP4WBQV?issuepage=1) · DE  
+   prawo wyborcze z kwietnia 1848 roku, paragraf 1 — Odczyt ze skanu · XII 2026
+
+116. [Breslauer Zeitung, 9 V 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) · DE  
+   warunki dobrowolnej pożyczki państwowej na pięć procent — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
