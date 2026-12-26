@@ -544,7 +544,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1818 | 255 | Według spisu urzędowego. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) |
-| przed 1867 | 550 | Druk z 1868 roku. 61 domów. 490 ewangelików, 52 katolików. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1864 | 550 | Druk z 1868 roku. 61 domów. 490 ewangelików, 52 katolików. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
 | 1867 | 561 | Spis powszechny. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 559 | 289 mężczyzn, 270 kobiet. 506 ewangelików, 51 katolików, 2 Żydów. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 521 | 493 ewangelików, 28 katolików. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
