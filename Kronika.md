@@ -205,7 +205,15 @@ Theodor Weise był w zarządzie mleczarni do śmierci. W lipcu 1902 roku już
 
 Synowie właściciela chodzili do szkoły w Debrznie. Otto, urodzony w 1878 roku, skończył ją w 1896 roku i chciał być rolnikiem. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521) Johannes był prawie pięć lat młodszy. We wrześniu 1898 roku uczeń Weise, najpewniej on, dostał w szkole książkę „Nasz cesarz” za pilność i dobre zachowanie. [78](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523)
 
-Johannes zdał potem maturę w Szczecinku, 22 września 1903 roku, i wrócił na wieś. W 1907 roku był rolnikiem w Prusinowie. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66) W sierpniu 1911 roku berlińska gazeta podała, że rolnik Weise z Prusinowa kupił folwark Neufeld w powiecie Rummelsburg, czyli miasteckim. Miał 312 hektarów i kosztował 285 000 marek. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) Czy to był Johannes, nie wiemy.
+Johannes zdał potem maturę w Szczecinku, 22 września 1903 roku, i wrócił na wieś. W 1907 roku był rolnikiem w Prusinowie. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
+
+W styczniu 1909 roku właściciel majątku Weise, najpewniej Otto, szukał przez gazetę młodego rolnika do pomocy, od 1 kwietnia. Gospodarstwo miało 900 mórg, czyli około 230 hektarów. Kandydat miał pochodzić z dobrej rodziny i mieć praktyczne oko. Pensja wynosiła 400 marek, najpewniej za rok. Na końcu Weise dopisał: „Etwas Polnisch erw.”, czyli mile widziany język polski, choć trochę. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4) Po co, nie wyjaśnił. W spisie z grudnia 1910 roku tylko trzy osoby w Prusinowie podały polski jako swój język. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Może chodziło o robotników, którzy przyjeżdżali na sezon. W styczniu 1910 roku Weise szukał pomocnika znowu. O polskim już nie pisał. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI44L4XBED6G3ZUV22EIJCOPMPGNYKFX?issuepage=6)
+
+![„Etwas Polnisch erw.”](assets/u_pomocnik1909.webp)
+
+Po polsku: mile widziany język polski, choć trochę. Weise szuka młodego rolnika do pomocy, styczeń 1909 roku. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4)
+
+W sierpniu 1911 roku berlińska gazeta podała, że rolnik Weise z Prusinowa kupił folwark Neufeld. Miał 312 hektarów i kosztował 285 000 marek. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) Gazeta umieściła go w powiecie miasteckim, najpewniej przez pomyłkę. Neufeld leżało koło [Białego Boru](https://adamzorib.github.io/bialy-bor/#gorzelnia1897). W październiku 1913 roku do zarządu tamtejszej gorzelni wszedł Hans Weise z Neufeld. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21) Hans to skrót od Johannes, więc to najpewniej on. Gdy Otto zginął w 1914 roku, zgłoszenia do pracy na tutejszym majątku przyjmował też Weise z Neufeld. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPH7KSG6KFSED76PXBETJICGCCG7OZFQ?issuepage=11)
 
 Do szkoły w Debrznie chodził wcześniej także Paul Kannenberg, syn właściciela majątku. Egzamin końcowy zdał w 1882 roku. [81](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) Rok później dawny uczeń Kannenberg z Prusinowa, najpewniej on, dał szkole pięć książek. [82](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
 
@@ -231,11 +239,11 @@ Pochód ruszył spod domu gospodarza Bahra. Plac ozdobiono zielenią i chorągw
 
 Relacja z uroczystości 7 czerwca 1900 roku. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
-W grudniu 1900 roku gazeta podała, że kościół stoi już w stanie surowym, czyli jeszcze bez wykończenia. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4) W 1901 roku zjazd Towarzystwa Gustawa Adolfa głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. Dostało prawie 1200 marek. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+W grudniu 1900 roku gazeta podała, że kościół stoi już w stanie surowym, czyli jeszcze bez wykończenia. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4) W 1901 roku zjazd Towarzystwa Gustawa Adolfa głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. Dostało prawie 1200 marek. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) Stary kościół stał w Ostrzy, po niemiecku Wusters. W marcu 1907 roku gazeta podała, że tamtejszy majątek kupiły lasy państwowe. Zapłaciły 100 300 marek. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
-### Koniec wspólnej kasy
+### Wspólna kasa
 
-Prusinowo, [Rozwory](https://adamzorib.github.io/rozwory/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
+Prusinowo, [Rozwory](https://adamzorib.github.io/rozwory/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. Założono ją 14 listopada 1883 roku na zebraniu w Cierzniach, ale siedzibę miała w Prusinowie. Na czele stanął Weise. Rachunki prowadził nauczyciel Gehrke. W zarządzie był też Bahr z Prusinowa. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) Pod koniec 1887 roku Weisego zastąpił nauczyciel Wedell z Cierzni. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZQ36YJ3VAS76VWN4GFK35BMZBXNUOH3?issuepage=18) W listopadzie 1900 roku członkowie postanowili kasę rozwiązać. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Dlaczego, nie wiemy.
 
 ### Spirytus z własnych kartofli
 
@@ -429,6 +437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 XI 1880** — Doktor Carl wyjmuje igłę obok serca. [25](https://www.digitale-sammlungen.de/de/view/bsb11460818?page=141)
 
+**14 XI 1883** — Powstaje wspólna kasa pożyczkowa z siedzibą w Prusinowie. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14)
+
 **13 VIII 1887** — Botanik Caspary zbiera rośliny. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 **IV 1888** — Gazeta pisze o spadku z Węgier dla robotnika N. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2)
@@ -466,6 +476,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1902** — Gazeta z Królewca pisze o wapnie na gruntach Prusinowa. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6)
 
 **II 1905** — Gazeta pisze o jeleniu, któremu ukradziono poroże. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
+
+**III 1907** — Gazeta: państwowe lasy kupiły majątek Wusters, dziś Ostrza. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6)
+
+**I 1909** — Weise szuka pomocnika. Mile widziany język polski. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4)
 
 **III 1912** — Nocny pożar u Eduarda Schulza. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4)
 
@@ -1066,6 +1080,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Deutscher Reichsanzeiger, 21 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8) · DE  
    S. 8: nowe nazwisko robotnika Johanna Friedricha Schwanza. — Odczyt ze skanu · XII 2026
+
+132. [Deutscher Reichsanzeiger, 15 X 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D64ONYRB6NZCSXLW3JRHIQA5WAGN2FC?issuepage=21) · DE  
+   S. 21, sąd w Białym Borze, 10 X 1913: do zarządu gorzelni w Neufeld wszedł Hans Weise z Neufeld. — Odczyt ze skanu · XII 2026
+
+133. [Deutscher Reichsanzeiger, 12 XII 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) · DE  
+   S. 14: wpis kasy pożyczkowej dla Prusinowa, Cierzni i Rozworów, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
+
+134. [Deutscher Reichsanzeiger, 18 I 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZQ36YJ3VAS76VWN4GFK35BMZBXNUOH3?issuepage=18) · DE  
+   S. 18: nowym przewodniczącym kasy jest nauczyciel Wedell z Cierzni, wpis z 30 XII 1887. — Odczyt ze skanu · XII 2026
+
+135. [Deutsche Tageszeitung, 4 I 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI44L4XBED6G3ZUV22EIJCOPMPGNYKFX?issuepage=6) · DE  
+   S. 6: Weise znowu szuka pomocnika. O języku polskim nie pisze. — Odczyt ze skanu · XII 2026
+
+136. [Deutsche Tageszeitung, 15 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPH7KSG6KFSED76PXBETJICGCCG7OZFQ?issuepage=11) · DE  
+   S. 11: Selma Weise szuka kogoś na miejsce poległego męża. Zgłoszenia przyjmuje Weise w Neufeld koło Białego Boru. — Odczyt ze skanu · XII 2026
+
+137. [Deutsche Tageszeitung, 22 I 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4) · DE  
+   S. 4: Weise z Prusinowa szuka młodego rolnika do pomocy. — Odczyt ze skanu · XII 2026
+
+138. [Norddeutsche Allgemeine Zeitung, 14 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6) · DE  
+   S. 6: państwowe lasy kupują majątek Wusters koło Lędyczka. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
