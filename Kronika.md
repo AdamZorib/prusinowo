@@ -227,7 +227,7 @@ Na listach z 1914 roku: August Plantiko. Z 1915 roku: Karl Bahr, Emil Stolp,
 
 Theodor Loriades z 93. rezerwowego pułku piechoty był w 1915 roku ranny na trzech listach. W maju 1918 roku podano, że nie żyje. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
-Weise z 61. rezerwowego pułku piechoty jest na liście z czerwca 1915 roku. [94](https://doi.org/10.5281/zenodo.18330751) Gazeta pisała o tym wcześniej. W listopadzie 1914 roku podała z Debrzna, że 21 października w walce pod Ełkiem zginął Weise, właściciel majątku i porucznik rezerwy. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2) To najpewniej ta sama osoba. Mógł to być Otto albo Johannes z tutejszego majątku, ale imienia nie podano.
+Weise z 61. rezerwowego pułku piechoty jest na liście z czerwca 1915 roku. [94](https://doi.org/10.5281/zenodo.18330751) Gazeta pisała o tym wcześniej. W listopadzie 1914 roku podała z Debrzna, że 21 października w walce pod Ełkiem zginął Weise, właściciel majątku i porucznik rezerwy. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2) To najpewniej ta sama osoba. Był to Otto z tutejszego majątku. Jego imię podaje nekrolog, który podpisała żona Selma. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8)
 
 ![„In einem Gefecht bei Lyck”](assets/u_weise1914.webp)
 
@@ -235,11 +235,25 @@ Po polsku: w walce pod Ełkiem. Wiadomość z Debrzna, po niemiecku Pr. Friedl
 
 ## 1918–1945 · Ostatnie niemieckie lata
 
+### Selma Weise
+
+Otto Weise z tutejszego majątku zginął 21 października 1914 roku w walce w powiecie ełckim na Mazurach. Prowadził swoją kompanię. Nazwę miejscowości w nekrologu zastąpiono kropkami. Nekrolog podpisała jego żona Selma. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) Była wdową po raz drugi. Jej pierwszy mąż, nadleśniczy Albert Schultze, też już nie żył. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4)
+
+![Nekrolog Ottona Weisego](assets/u_nekrolog1914.webp)
+
+Podpisała go żona, „Frau Selma Weise”. Zamiast nazwy miejscowości są kropki. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8)
+
+Majątek miał około 900 mórg, czyli ponad 200 hektarów. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MMCSQUH7LRIHV7UT6PDFY6MK6JU5Z3F?issuepage=4) Dziesięć dni po nekrologu Selma dała ogłoszenie. Szukała starszego rolnika, może dawnego właściciela, który poprowadzi gospodarstwo do końca wojny. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12) Na Wielkanoc 1918 roku ogłosiła zaręczyny najstarszej córki, Gertrud. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4) We wrześniu 1920 roku szukała nauczyciela domowego dla dwóch chłopców. Mieli dziewięć i jedenaście lat. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFBBBC3QUHDMCCJZ3X6FQ7N3FJQH5FGO?issuepage=7)
+
 ### Zebranie w gorzelni
 
 Dawno po odejściu nauczyciela Gehrkego pszczelarze z Prusinowa i okolicy też mieli swoje koło. W 1925 roku na jego czele stał Haack, zarządca gorzelni. [88](https://archive.org/details/mab-15/page/n72) Spotykali się w niedziele, zwykle o trzeciej. Raz w gorzelni w Prusinowie, raz u karczmarza Schewego w [Cierzniach](https://adamzorib.github.io/cierznie/), raz w [Lędyczku](https://adamzorib.github.io/ledyczek/). [89](https://archive.org/details/mab-13/page/n118) [90](https://archive.org/details/mab-15/page/n209)
 
 12 lipca 1925 roku mieli wybrać nowego przewodniczącego, bo dotychczasowy, najpewniej Haack, odchodził. [90](https://archive.org/details/mab-15/page/n209) Przyszło za mało ludzi. Zebranie wyznaczono drugi raz, na 13 września, u Haacka. Składka wynosiła cztery marki na rok. [91](https://archive.org/details/mab-15/page/n278) W styczniu 1926 roku każdy miał jeszcze podać, ile ma rodzin pszczelich i ile zebrał miodu i wosku. Dotychczasowy przewodniczący odszedł 30 grudnia. [92](https://archive.org/details/mab-16/page/n39) Kto był następny, nie wiemy.
+
+### Spółka od prądu
+
+W lutym 1926 roku urzędowa gazeta ogłosiła, że w Prusinowie jest spółdzielnia elektryczna. Miała zbudować sieć elektryczną we wsi, kupować prąd i rozdzielać go między gospodarstwa. Chciała też mieć wspólne maszyny rolnicze. Pod wpisem sądu w Debrznie stoi styczeń 1925 roku, przy statucie też. Możliwe, że to pomyłka i chodziło o 1926 rok. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19) Kiedy we wsi zapaliło się pierwsze światło, nie wiemy.
 
 ### Siedemdziesięcioro pięcioro dzieci
 
@@ -248,6 +262,16 @@ W 1927 roku do szkoły chodziło 75 dzieci. Miały dwóch nauczycieli. [44](ht
 ![Wieś wokół stawu](assets/mapa1935.webp)
 
 Prützenwalde na mapie 1∶25 000. Rzeka na południu to dzisiejsza Debrzynka. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Dwie wersje jednej niedzieli
+
+3 kwietnia 1932 roku na majątku w Prusinowie zebrali się ludzie z SA, czyli z bojówek Hitlera. Co tam robili, opisano na dwa sposoby. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
+
+Pierwszy opis wydrukował „Vorwärts”, gazeta socjaldemokratów, przeciwników nazistów. Według niej przyjechało około pięciuset ludzi z północnej części prowincji. Wieziono ich motocyklami, ciężarówkami i autami, bez zezwolenia. Opróżniono dla nich dużą stodołę. Straże pilnowały, żeby nikt obcy nie wszedł. We wsi do późnej nocy było słychać komendy i werble. Sprawdzano podobno, czy ci ludzie nadają się na „Ernstfall”, czyli do prawdziwej walki. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2)
+
+Drugą wersję przysłał poseł Kasche, który dowodził tu SA. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) Gazeta wydrukowała ją w czerwcu. Kasche powołał się na prawo prasowe. Pisał, że spotkały się tylko oddziały z powiatu człuchowskiego. Ciężarówek, straży i werbli nie było, a ludzie mieli zwykłe sportowe ubrania. Przyznał, że sprawdzano ich „wyszkolenie polityczne i sportowe”. Potwierdził też, że na majątku, u krewnych, mieszka dowódca SA Marx. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
+
+Kto mówił prawdę, nie wiemy. Według „Vorwärts” majątek należał do pani Weise. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) Czy była to Selma, gazeta nie podaje.
 
 ### Mur pod ochroną
 
@@ -375,9 +399,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
 
+**14 XI 1914** — Selma Weise szuka kierownika majątku na czas wojny. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12)
+
 **12 VII 1925** — Na zebranie pszczelarzy przychodzi za mało ludzi. [91](https://archive.org/details/mab-15/page/n278)
 
+**II 1926** — Gazeta urzędowa ogłasza spółdzielnię elektryczną. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19)
+
 **1927** — Szkoła ma 75 uczniów. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+**3 IV 1932** — Zjazd SA na majątku. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3)
 
 **25 IV 1939** — Mur cmentarza pod ochroną. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo-cmentarz.html)
 
@@ -455,6 +485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Weise** — właściciel majątku, naczelnik okręgu w 1891 roku
 
 **Otto i Johannes Weise** — synowie właściciela majątku
+
+**Selma Weise** — wdowa po Ottonie, prowadziła majątek po 1914 roku
 
 ### Gdzie szukać śladów rodziny?
 
@@ -868,6 +900,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
    S. 7: plan kanalizacji Rozwór i Prusinowa w kolejnych dwóch latach. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [„Deutsche Tageszeitung”, 22 XII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MMCSQUH7LRIHV7UT6PDFY6MK6JU5Z3F?issuepage=4) · DE  
+   S. 4: ogłoszenie Weisego: majątek ma 900 mórg — Odczyt ze skanu · XII 2026
+
+105. [„Deutsche Tageszeitung”, 4 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8) · DE  
+   S. 8: nekrolog Ottona Weisego, podpisany przez żonę Selmę — Odczyt ze skanu · XII 2026
+
+106. [„Deutsche Tageszeitung”, 14 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12) · DE  
+   S. 12: Selma Weise szuka kierownika majątku na czas wojny — Odczyt ze skanu · XII 2026
+
+107. [„Deutsche Tageszeitung”, 3 IV 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4) · DE  
+   S. 4: zaręczyny Gertrud Schultze i Artura Volla — Odczyt ze skanu · XII 2026
+
+108. [„Tägliche Rundschau”, 10 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFBBBC3QUHDMCCJZ3X6FQ7N3FJQH5FGO?issuepage=7) · DE  
+   S. 7: pani Weise szuka nauczyciela domowego — Odczyt ze skanu · XII 2026
+
+109. [„Deutscher Reichsanzeiger”, 9 II 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/63Q4TANSKTGNWDIZEWMO2RFJIP6YLTYF?issuepage=19) · DE  
+   S. 19: wpis spółdzielni elektrycznej i maszynowej w Prützenwalde — Odczyt ze skanu · XII 2026
+
+110. [„Vorwärts”, 7 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6NIEV7Y2ADOHOCBZNO3GMJG4M4MRCXI?issuepage=2) · DE  
+   S. 2: „Wann hört das auf?”, artykuł gazety socjaldemokratów o apelu SA — Odczyt ze skanu · XII 2026
+
+111. [„Vorwärts”, 11 VI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JCDIO5TFQS6AH652VJ5GB4CYPRXP7H5V?issuepage=3) · DE  
+   S. 3: sprostowanie posła Kaschego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
