@@ -121,7 +121,7 @@ W grudniu 1866 roku Fritz Görtz z wybudowania pod Prusinowem zamienił najpe
 
 Nie każdemu się udało. We wrześniu 1860 roku gazeta w Gdańsku ogłosiła licytację gospodarstwa Friedricha Petersa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565496) Tydzień wcześniej ogłosiła licytację dawnego państwowego folwarku, który miał Plath. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565490) Folwark miał numer 19. W 1884 roku był znowu na sprzedaż. Kosztował 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073)
 
-9 grudnia 1869 roku o pierwszej po południu wyprzedawano dobytek Theodora Buchholza, który gospodarował pod wsią. Kupić można było meble, cztery cielęta, dwa źrebaki, byka, dwie świnie i 45 tysięcy kamieni wapiennych. [73](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462) W sierpniu 1888 roku gazeta podała, że Wilhelm Müller sprzedał 330 mórg razem ze zwierzętami i sprzętem. Kupił je Ernst Panknin ze [Strzeczony](https://adamzorib.github.io/strzeczona/) za 36 300 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814)
+9 grudnia 1869 roku o pierwszej po południu wyprzedawano dobytek Theodora Buchholza, który gospodarował pod wsią. Kupić można było meble, cztery cielęta, dwa źrebaki, byka, dwie świnie i 45 tysięcy kamieni wapiennych. [73](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462) W sierpniu 1888 roku gazeta podała, że Wilhelm Müller sprzedał 330 mórg razem ze zwierzętami i sprzętem. Kupił je Ernst Panknin ze [Strzeczony](https://adamzorib.github.io/strzeczona/) za 36 300 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814)
 
 ## 1871–1918 · „Pomóżcie nam zbudować kościół!”
 
@@ -209,6 +209,20 @@ W nocy na 20 marca 1912 roku zapalił się dom Eduarda Schulza. Ogień rozszed
 
 W 1914 roku w Prusinowie były dwa telefony. Weise miał numer 2, a Bahr numer 9. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 115 wpisów z miejscem Prützenwalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Pützenwalde. To 86 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: August Plantiko. Z 1915 roku: Karl Bahr, Emil Stolp, Emil Radeske, Paul Sengpiehl, Robert Hüske, Weise (bez imienia), Otto Bleck, August Plantikow, Albert Loriadis, Max Schwanz. Z 1916 roku: Paul Kaaz, Otto Panknin, Theodor Berg, Friedrich Kopischke. Z 1917 roku: Karl Schulz, Otto Hahlweg, Friedrich Machnick, Paul Schewe, Paul Hahlweg, Otto Nimtz, Friedrich Schulz. Z 1918 roku: Ernst Hackbarth, Theodor Loriades, Karl Maschke, August Adam. Przy nazwiskach Otto Bleck i Theodor Berg późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [94](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Theodor Loriades z 93. rezerwowego pułku piechoty był w 1915 roku ranny na trzech listach. W maju 1918 roku podano, że nie żyje. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+Weise z 61. rezerwowego pułku piechoty jest na liście z czerwca 1915 roku. [94](https://doi.org/10.5281/zenodo.18330751) Gazeta pisała o tym wcześniej. W listopadzie 1914 roku podała z Debrzna, że 21 października w walce pod Ełkiem zginął Weise, właściciel majątku i porucznik rezerwy. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2) To najpewniej ta sama osoba. Mógł to być Otto albo Johannes z tutejszego majątku, ale imienia nie podano.
+
+![„In einem Gefecht bei Lyck”](assets/u_weise1914.webp)
+
+Po polsku: w walce pod Ełkiem. Wiadomość z Debrzna, po niemiecku Pr. Friedland, z 6 listopada 1914 roku. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2)
+
 ## 1918–1945 · Ostatnie niemieckie lata
 
 ### Zebranie w gorzelni
@@ -223,7 +237,7 @@ W 1927 roku do szkoły chodziło 75 dzieci. Miały dwóch nauczycieli. [44](ht
 
 ![Wieś wokół stawu](assets/mapa1935.webp)
 
-Prützenwalde na mapie 1∶25 000. Rzeka na południu to dzisiejsza Debrzynka. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Prützenwalde na mapie 1∶25 000. Rzeka na południu to dzisiejsza Debrzynka. [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Mur pod ochroną
 
@@ -328,6 +342,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1912** — Nocny pożar u Eduarda Schulza. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4)
 
 **1912** — Parafia Wusters zmienia nazwę na Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+
+**1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
 
 **12 VII 1925** — Na zebranie pszczelarzy przychodzi za mało ludzi. [91](https://archive.org/details/mab-15/page/n278)
 
@@ -584,7 +600,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 115: igła w piersi Kopischke z Prützenwalde, 9 XI 1880. — Odczyt ze skanu · XII 2026
 
 26. [Posener Zeitung nr 415 z 17 VI 1884](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073) · DE  
-   Majątek Prützenwalde nr 19 na sprzedaż za 43 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+   Majątek Prützenwalde nr 19 na sprzedaż za 43 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 27. [Gemeindelexikon für die Provinz Westpreussen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    S. 160–161: Prützenwalde nr 67, Rosenfelde nr 69. — Odczyt ze skanu · XII 2026
@@ -701,7 +717,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Lista składek na pomoc dla uczniów: Neubauer z Rosenfelde, Weise z Prützenwalde. — Tekst rozpoznany maszynowo · XII 2026
 
 65. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000 z pomiarów 1796–1802. Serwis Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000 z pomiarów 1796–1802. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
 66. [Topographische Karte 1:25 000, arkusz 2468 Peterswalde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
    Obie wsie, cmentarze, wybudowania. Serwis Mapster. — Odczyt ze skanu · XII 2026
@@ -725,16 +741,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Dobrowolne datki na potrzeby państwa, 27 VIII – 2 IX 1848: „756. Hofbes. Hrn. Ludwig Bordt in Prützenwalde 31 Lth. Silber”. — Odczyt ze skanu · XII 2026
 
 73. [Druga Beilage do Oeffentlicher Anzeiger nr 47, Marienwerder, 24 XI 1869](https://archive.org/details/pbc.gda.pl.Nr_047_2_75462) · DE  
-   Aukcja u Theodora Buchholza, Abbau Prützenwalde, 9 XII 1869, godz. 13: meble, 4 cielęta, 2 źrebięta, byk, 2 świnie, 45 000 „Kalksteine”. — Tekst rozpoznany maszynowo · XII 2026
+   Aukcja u Theodora Buchholza, Abbau Prützenwalde, 9 XII 1869, godz. 13: meble, 4 cielęta, 2 źrebięta, byk, 2 świnie, 45 000 „Kalksteine”. — Tekst rozpoznany maszynowo · XII 2026
 
 74. [Danziger Zeitung nr 8576, 24 VI 1874, wydanie wieczorne, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) · DE  
    Człuchów, 22 VI 1874: lista zaprzysiężonych naczelników okręgów, wśród nich Kannenberg z Prützenwalde. — Odczyt ze skanu · XII 2026
 
 75. [Danziger Zeitung nr 17017, 12 IV 1888, wydanie wieczorne, s. 3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2) · DE  
-   Debrzno, 9 IV 1888: ubogi robotnik N. z Prützenwalde dziedziczy 150 000 marek po dziadku, kuśnierzu na Węgrzech. — Odczyt ze skanu · XII 2026
+   Debrzno, 9 IV 1888: ubogi robotnik N. z Prützenwalde dziedziczy 150 000 marek po dziadku, kuśnierzu na Węgrzech. — Odczyt ze skanu · XII 2026
 
 76. [Thorner Presse nr 202, VIII 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_202_153814) · DE  
-   Gospodarstwo Wilhelma Müllera, 330 mórg z inwentarzem, kupił za 36 300 marek Ernst Panknin ze Strzeczony. — Tekst rozpoznany maszynowo · XII 2026
+   Gospodarstwo Wilhelma Müllera, 330 mórg z inwentarzem, kupił za 36 300 marek Ernst Panknin ze Strzeczony. — Tekst rozpoznany maszynowo · XII 2026
 
 77. [Königliches Progymnasium zu Pr. Friedland, sprawozdanie za rok 1895/96](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521) · DE  
    Otto Weise, ur. 23 I 1878 w Prützenwalde, syn właściciela majątku, zdał egzamin końcowy, zawód: rolnik. — Tekst rozpoznany maszynowo · XII 2026
@@ -786,6 +802,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [„Die Presse”, Toruń, nr 69, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4) · DE  
    Wiadomość z 20 marca: nocny pożar u Eduarda Schulza — Odczyt ze skanu · XII 2026
+
+94. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 115 wpisów z miejscem Prützenwalde, Kreis Schlochau, 86 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Pützenwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+95. [„Die Presse”, Toruń, nr 263, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2) · DE  
+   Wiadomość z Debrzna z 6 listopada: poległ porucznik rezerwy Weise — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
