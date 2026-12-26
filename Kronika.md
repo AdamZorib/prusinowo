@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Na pociechę wszystkich dusz
 
-Prusinowo leży na południu gminy [Debrzno](https://adamzorib.github.io/debrzno/), nad podłużnym stawem, niedaleko rzeki Debrzynki. Do 1945 roku nazywało się Prützenwalde. [1](https://pl.wikipedia.org/wiki/Prusinowo_(wojew%C3%B3dztwo_pomorskie)) [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [4](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Prusinowo leży na południu gminy Debrzno, nad podłużnym stawem, niedaleko rzeki Debrzynki. Do 1945 roku nazywało się Prützenwalde. [1](https://pl.wikipedia.org/wiki/Prusinowo_(wojew%C3%B3dztwo_pomorskie)) [66](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [4](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Sołtys Jakub
 
@@ -289,6 +289,14 @@ W styczniu 2001 roku reporter zapytał sołtysa, z czego jest dumny. „Nie m
 
 Gazeta zauważyła coś, o czym sołtys nie wspomniał: „We wsi wyróżnia się budynek kościoła”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
 
+### Strażacy przy kościele
+
+W 2002 roku straże z całej gminy [Debrzno](https://adamzorib.github.io/debrzno/) po raz pierwszy ćwiczyły razem. Na miejsce wybrano kościół w Prusinowie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
+
+W 2004 roku gmina budowała wodociąg z Prusinowa w stronę Buszkowa. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Dziewiętnaście lat wcześniej wodociąg w Prusinowie był dopiero w planach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) Kiedy woda popłynęła w samej wsi, nie wiemy.
+
+W grudniu 2009 roku gmina planowała we wsi kanalizację, w ciągu dwóch następnych lat. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Czy powstała, nie wiemy.
+
 ### Od centrum w lewo
 
 W sierpniu 2010 roku gazeta znowu pytała tego samego sołtysa. Mieszkańców było 164. Na remont czekało trzysta metrów drogi, od skrzyżowania w lewo. Świetlica miała już nowy dach. W środku wsi stanął krzyż. Autobus przyjeżdżał dwa razy dziennie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
@@ -387,7 +395,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 I 2001** — Reporter pyta sołtysa, z czego jest dumny. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
 
+**2002** — Straże z całej gminy ćwiczą przy kościele. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
+
 **13 IX 2003** — Zapowiedziane dożynki całej gminy w Prusinowie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+
+**2004** — Budowa wodociągu w stronę Buszkowa. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
 **20 VIII 2010** — 164 mieszkańców i remont drogi. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
@@ -847,6 +859,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875) · PL  
    Notatka „Prawdziwki w cenie”: gdzie w gminie Debrzno zbiera się grzyby i ile płaci skup — Tekst rozpoznany maszynowo · XII 2026
+
+101. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 XI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439) · PL  
+   S. 7: pierwsze ćwiczenia wszystkich straży z gminy Debrzno, przy kościele w Prusinowie (w tekście maszynowym „Prusmowie”). — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+   S. 25: wykaz inwestycji gminy Debrzno, budowa wodociągu „Prusinowo kierunek Buszkowo” (2004 r.). — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
+   S. 7: plan kanalizacji Rozwór i Prusinowa w kolejnych dwóch latach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
