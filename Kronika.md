@@ -36,7 +36,7 @@ Badacz, który w 1901 roku szukał śladów tej drogi, uznał, że chodzi o P
 
 ### Do młyna w Cierzniach
 
-Na początku XV wieku ludzie z Prusinowa musieli mleć zboże w [Cierzniach](https://adamzorib.github.io/cierznie/). [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1433 roku 39 łanów z 61 stało pustych. [9](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=177)
+Na początku XV wieku ludzie z Prusinowa musieli mleć zboże w Cierzniach. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1433 roku 39 łanów z 61 stało pustych. [9](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=177)
 
 ## 1454–1772 · „Dla ubóstwa do tych czas nic nie oddali”
 
@@ -46,7 +46,7 @@ W 1565 roku królewscy urzędnicy policzyli 70 [włók](https://adamzorib.gith
 
 ### „I nigdzie indziej”
 
-W 1596 roku młynarz z [Lędyczka](https://adamzorib.github.io/ledyczek/) Bartholmes Göde miał dobudować drugą parę kamieni. Dostał za to stałych klientów. Prusinowu kazano mleć tylko u niego, „i nigdzie indziej”. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W 1596 roku młynarz z Lędyczka Bartholmes Göde miał dobudować drugą parę kamieni. Dostał za to stałych klientów. Prusinowu kazano mleć tylko u niego, „i nigdzie indziej”. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Co druga niedziela
 
@@ -92,7 +92,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [83](https://w
 
 ### Cennik pastora
 
-5 kwietnia 1824 roku ewangelików z Prusinowa, [Rozworów](https://adamzorib.github.io/rozwory/) i Cierzni przypisano do kościoła w Ostrzy, po niemiecku Wusters. Od razu ogłoszono ceny. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
+5 kwietnia 1824 roku ewangelików z Prusinowa, Rozworów i Cierzni przypisano do kościoła w Ostrzy, po niemiecku Wusters. Od razu ogłoszono ceny. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
 - Chrzest: 10 srebrnych groszy i „zwyczajowy dar” z gospodarstwa.
 - Ślub: 1 [talar](https://adamzorib.github.io/czarne/slownik.html#talar) i [szefel](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa.
@@ -197,11 +197,21 @@ Relacja z uroczystości 7 czerwca 1900 roku. [36](https://archive.org/details/
 
 Rok później zjazd ewangelików głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. Dostało prawie 1200 marek. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
+### Koniec wspólnej kasy
+
+Prusinowo, [Rozwory](https://adamzorib.github.io/rozwory/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
+
 ### Numer 2 i numer 9
 
 W 1914 roku w Prusinowie były dwa telefony. Weise miał numer 2, a Bahr numer 9. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 ## 1918–1945 · Ostatnie niemieckie lata
+
+### Zebranie w gorzelni
+
+Dawno po odejściu nauczyciela Gehrkego pszczelarze z Prusinowa i okolicy też mieli swoje koło. W 1925 roku na jego czele stał Haack, zarządca gorzelni. [88](https://archive.org/details/mab-15/page/n72) Spotykali się w niedziele, zwykle o trzeciej. Raz w gorzelni w Prusinowie, raz u karczmarza Schewego w [Cierzniach](https://adamzorib.github.io/cierznie/), raz w [Lędyczku](https://adamzorib.github.io/ledyczek/). [89](https://archive.org/details/mab-13/page/n118) [90](https://archive.org/details/mab-15/page/n209)
+
+12 lipca 1925 roku mieli wybrać nowego przewodniczącego, bo dotychczasowy, najpewniej Haack, odchodził. [90](https://archive.org/details/mab-15/page/n209) Przyszło za mało ludzi. Zebranie wyznaczono drugi raz, na 13 września, u Haacka. Składka wynosiła cztery marki na rok. [91](https://archive.org/details/mab-15/page/n278) W styczniu 1926 roku każdy miał jeszcze podać, ile ma rodzin pszczelich i ile zebrał miodu i wosku. Dotychczasowy przewodniczący odszedł 30 grudnia. [92](https://archive.org/details/mab-16/page/n39) Kto był następny, nie wiemy.
 
 ### Siedemdziesięcioro pięcioro dzieci
 
@@ -307,9 +317,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 VI 1900** — Kamień węgielny. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
+**XI 1900** — Trzy wsie rozwiązują wspólną kasę. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1)
+
 **24 IX 1901** — Zapowiedziany dzień poświęcenia kościoła. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672)
 
 **1912** — Parafia Wusters zmienia nazwę na Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+
+**12 VII 1925** — Na zebranie pszczelarzy przychodzi za mało ludzi. [91](https://archive.org/details/mab-15/page/n278)
 
 **1927** — Szkoła ma 75 uczniów. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
@@ -745,6 +759,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [„Der Gesellige”, Grudziądz, nr 221, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_221_245794/page/n2) · DE  
    Wiadomość z Człuchowa z 19 września: budowa szosy — Odczyt ze skanu · XII 2026
+
+87. [„Der Gesellige”, Grudziądz, nr 271, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 16 listopada: koniec wspólnej kasy — Odczyt ze skanu · XII 2026
+
+88. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich zarządca gorzelni Haack z Prusinowa — Odczyt ze skanu · XII 2026
+
+89. [„Märkische Bienenzeitung”, rocznik 13, 1923](https://archive.org/details/mab-13/page/n118) · DE  
+   Zapowiedź zebrania 15 lipca 1923 roku w gorzelni w Prusinowie. Inne zebrania z 1923 roku: strony n30, n103 i n152 — Odczyt ze skanu · XII 2026
+
+90. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n209) · DE  
+   Zapowiedź zebrania 12 lipca 1925 roku u Schewego w Cierzniach — Odczyt ze skanu · XII 2026
+
+91. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n278) · DE  
+   Zapowiedź zebrania 13 września 1925 roku u Haacka — Odczyt ze skanu · XII 2026
+
+92. [„Märkische Bienenzeitung”, rocznik 16, 1926](https://archive.org/details/mab-16/page/n39) · DE  
+   Prośba do członków koła o liczby za 1925 rok. Wiadomość kończy się na następnej stronie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
