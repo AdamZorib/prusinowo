@@ -167,6 +167,12 @@ Gazeta z Gdańska o spadku robotnika z Prusinowa, 12 kwietnia 1888 roku. [75
 
 Jaka to była suma, widać z ogłoszenia sprzed czterech lat. Cały folwark numer 19 kosztował wtedy 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073) Gazeta podała tylko pierwszą literę nazwiska: N. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2) Czy pieniądze naprawdę przyszły, nie wiemy.
 
+### „Wujek od polowania”
+
+Na początku 1890 roku ktoś z Prusinowa zapytał berlińską gazetę o polowanie. Nazwiska nie znamy. Gazeta nazwała go „Jagdonkel”, czyli „wujek od polowania”. Jego pytań nie wydrukowała, tylko odpowiedzi. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6)
+
+Na wspólnym terenie gospodarzy można było albo nie polować, albo wydzierżawić polowanie, albo zatrudnić myśliwego na ich rachunek. Nigdzie nie jest jednak napisane, że naczelnik gminy może polować „na własną rękę i do własnej kieszeni”. Gospodarze nie mogli też połączyć swoich pól i założyć osobnego terenu do polowań. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6) Czy naczelnik naprawdę tak polował, nie wiemy. Powiatu gazeta nie podała, ale innej wsi o nazwie Prützenwalde nie znamy.
+
 ### Skok
 
 We wrześniu 1891 roku powiat szykował budowę szosy przez Prusinowo. Miała mieć ponad piętnaście kilometrów i kosztować 77 tysięcy marek. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_221_245794/page/n2) Późną jesienią prace już trwały. Robotnik, który tłukł kamienie na drogę, mieszkał przy niej z żoną i trojgiem dzieci w ziemiance. Pewnego wieczoru belki nad ich głowami zaczęły trzeszczeć. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
@@ -189,15 +195,17 @@ Gazeta z Grudziądza o pożegnaniu nauczyciela. [35](https://archive.org/detai
 
 ### Pan Weise
 
-Pierwszym naczelnikiem okręgu był od czerwca 1874 roku Kannenberg z Prusinowa. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) Potem ten urząd miał Weise, właściciel majątku pod wsią. Do okręgu należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W październiku 1893 roku Weise z Prusinowa sprzedawał przez gazetę ręczną wirówkę, czyli maszynę, która oddziela śmietanę od mleka. Chciał za nią 225 marek. Przerabiała sto litrów na godzinę i według ogłoszenia nie hałasowała. Pozbywał się jej, bo zakładano spółdzielnię mleczarską. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13) Gdzie, tego gazeta nie mówi. W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ta sama osoba.
+Pierwszym naczelnikiem okręgu był od czerwca 1874 roku Kannenberg z Prusinowa. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) Potem ten urząd miał Weise, właściciel majątku pod wsią. Do okręgu należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W październiku 1893 roku Weise z Prusinowa sprzedawał przez gazetę ręczną wirówkę, czyli maszynę, która oddziela śmietanę od mleka. Chciał za nią 225 marek. Przerabiała sto litrów na godzinę i według ogłoszenia nie hałasowała. Pozbywał się jej, bo zakładano spółdzielnię mleczarską. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13) Gdzie, tego gazeta nie mówi. Najpewniej w sąsiedniej Trudnej, po niemiecku Kappe. Mleczarnia miała tam statut od 28 marca 1893 roku, a w zarządzie był Theodor Weise z Prusinowa. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24) W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ta sama osoba.
 
 ![„Handcentrifuge für 225 Mk.”](assets/u_wirowka1893.webp)
 
 Po polsku: ręczna wirówka za 225 marek. Prützenwalde to dawna nazwa Prusinowa. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13)
 
+Theodor Weise był w zarządzie mleczarni do śmierci. W lipcu 1902 roku już nie żył, a na jego miejsce wszedł syn Otto. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZSDVSO2SMWWIP4KNQEDYAS66PGSZSGYH?issuepage=18) [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6FQ4DBLNR45WYHAC6LXNE4RR5N5ZMGUQ?issuepage=8) W grudniu 1910 roku członkowie spółdzielni postanowili, że będą też prowadzić piekarnię. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OYFVVUFVC6BDA6SWTUI546CVL4EYT2?issuepage=29)
+
 Synowie właściciela chodzili do szkoły w Debrznie. Otto, urodzony w 1878 roku, skończył ją w 1896 roku i chciał być rolnikiem. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521) Johannes był prawie pięć lat młodszy. We wrześniu 1898 roku uczeń Weise, najpewniej on, dostał w szkole książkę „Nasz cesarz” za pilność i dobre zachowanie. [78](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523)
 
-Johannes zdał potem maturę w Szczecinku, 22 września 1903 roku, i wrócił na wieś. W 1907 roku był rolnikiem w Prusinowie. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
+Johannes zdał potem maturę w Szczecinku, 22 września 1903 roku, i wrócił na wieś. W 1907 roku był rolnikiem w Prusinowie. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66) W sierpniu 1911 roku berlińska gazeta podała, że rolnik Weise z Prusinowa kupił folwark Neufeld w powiecie Rummelsburg, czyli miasteckim. Miał 312 hektarów i kosztował 285 000 marek. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) Czy to był Johannes, nie wiemy.
 
 Do szkoły w Debrznie chodził wcześniej także Paul Kannenberg, syn właściciela majątku. Egzamin końcowy zdał w 1882 roku. [81](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n19) Rok później dawny uczeń Kannenberg z Prusinowa, najpewniej on, dał szkole pięć książek. [82](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
 
@@ -210,6 +218,10 @@ Na niedzielę 18 czerwca 1899 roku jeden z ewangelickich kościołów w Torun
 ![„Kirchbau in Prützenwalde”](assets/u_kolekta1899.webp)
 
 Zapowiedź nabożeństw w Toruniu. Przy drugim kościele zapisano, że pieniądze zbiera się na budowę w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2)
+
+O pieniądze proszono także daleko stąd. W czerwcu 1899 roku gazeta z Saksonii opisała zjazd Towarzystwa Gustawa Adolfa we Frankenbergu. Mówił tam pastor Müller z [Lędyczka](https://adamzorib.github.io/ledyczek/). Budowę kościoła w Prusinowie nazwał pilną potrzebą. Opowiadał, że w Prusach Zachodnich dzieci nieraz mają trzydzieści kilometrów drogi na naukę do konfirmacji. O katolikach mówił wrogo. Zarzucał im, że sieją niezgodę w małżeństwach, w których mąż i żona są różnych wyznań. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLZIG22DR64W7DBZR7GVQUENG2NUTZUK?issuepage=5) To głos jednej strony.
+
+W tym samym miesiącu inna gazeta podała, że najwyższe władze Kościoła ewangelickiego w Berlinie przekazały na budowę 3000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3) W czerwcu 1900 roku lipski związek Towarzystwa zebrał się w Zwickau. Dał 5500 marek trzem gminom razem. Jedna była w Czechach, druga na Węgrzech, a trzecią było Prusinowo. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MORCYFSLJGRMG4BZIL45PGJU2USOBJ?issuepage=6) Ile z tego przypadło Prusinowu, gazeta nie napisała.
 
 ### 7 czerwca 1900
 
@@ -224,6 +236,30 @@ W grudniu 1900 roku gazeta podała, że kościół stoi już w stanie surowym
 ### Koniec wspólnej kasy
 
 Prusinowo, [Rozwory](https://adamzorib.github.io/rozwory/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
+
+### Spirytus z własnych kartofli
+
+W 1901 roku w Prusinowie powstała spółdzielnia gorzelniana. Jej członkowie chcieli robić spirytus z kartofli, które sami uprawiali. Statut podpisano 17 marca w sąsiedniej Trudnej, po niemiecku Kappe. W czerwcu sąd w Debrznie wpisał spółdzielnię do rejestru, pod numerem pierwszym. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21)
+
+Na czele stanął Otto Krekeler z Trudnej. W zarządzie byli też dwaj właściciele majątków z [Rozworów](https://adamzorib.github.io/rozwory/), Ernst Hochbaum i Albert Kathke. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) W lutym 1906 roku Kathke odszedł, a do zarządu wszedł Otto Weise z Prusinowa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28)
+
+Gorzelnia we wsi działała jeszcze w 1925 roku. Zbierali się w niej wtedy pszczelarze. [88](https://archive.org/details/mab-15/page/n72) [90](https://archive.org/details/mab-15/page/n209) Czy nadal należała do spółdzielni, nie wiemy.
+
+### Wapno pod łąkami
+
+Wiosną 1902 roku gazeta z Królewca napisała, że na południu Prus Zachodnich znaleziono wapno. Leżało na gruntach Prusinowa, Trudnej i majątku Huta koło Łąkiego. Najwięcej było go chyba pod łąkami w Hucie. Trzy próbki zbadano w Gdańsku, a w Malborku badał je Hennig, nauczyciel w szkole rolniczej. Obaj badacze chwalili znalezisko. Hennig podał, że w próbce było prawie 96 procent wapna. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6)
+
+Takie wapno miało być dobrym nawozem na pola, którym go brakowało. Na jedną morgę można było dać około trzydziestu cetnarów, czyli półtorej tony. Wiosną 1902 roku wapna jeszcze nie wydobywano. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6) Czy zaczęto później, nie wiemy.
+
+### Jeleń bez poroża
+
+W lutym 1905 roku gazeta z zachodu Niemiec wydrukowała wiadomość pod tytułem „Oszukany myśliwy”. Nadleśniczy z [Lędyczka](https://adamzorib.github.io/ledyczek/), hrabia vom Hagen, zastrzelił w lesie koło Prusinowa wspaniałego jelenia. Poroże miało dwanaście odnóg. Którego dnia to było, gazeta nie podała. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
+
+![„Oszukany myśliwy”](assets/u_jelen1905.webp)
+
+Wiadomość o jeleniu bez poroża. Walder Zeitung, 27 lutego 1905 roku. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
+
+Hrabia załatwiał potem z leśnikiem wóz w Lędyczku. W tym czasie ktoś odciął jeleniowi wierzch czaszki i zabrał poroże. Do dnia, w którym to pisano, nikogo nie znaleziono. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
 
 ### Obudził ją dym
 
@@ -258,6 +294,16 @@ Otto Weise z tutejszego majątku zginął 21 października 1914 roku w walce 
 Podpisała go żona, „Frau Selma Weise”. Zamiast nazwy miejscowości są kropki. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODZ4EARL3JQXOVOEYRTDSST4VVAJXFQX?issuepage=8)
 
 Majątek miał około 900 mórg, czyli ponad 200 hektarów. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2MMCSQUH7LRIHV7UT6PDFY6MK6JU5Z3F?issuepage=4) Dziesięć dni po nekrologu Selma dała ogłoszenie. Szukała starszego rolnika, może dawnego właściciela, który poprowadzi gospodarstwo do końca wojny. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12) Na Wielkanoc 1918 roku ogłosiła zaręczyny najstarszej córki, Gertrud. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MIK36KBCXBAJDDN3VR5DW7RMCZKTXP3B?issuepage=4) We wrześniu 1920 roku szukała nauczyciela domowego dla dwóch chłopców. Mieli dziewięć i jedenaście lat. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KFBBBC3QUHDMCCJZ3X6FQ7N3FJQH5FGO?issuepage=7)
+
+### Od ogona do łabędzia
+
+Albert Friedrich Schwanz był murarzem w Prusinowie. Tu się też urodził, 18 czerwca 1889 roku. Jego nazwisko znaczy po niemiecku „ogon”. 1 lutego 1921 roku minister sprawiedliwości pozwolił mu nazywać się Schwan, czyli „łabędź”. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6)
+
+![Schwanz, odtąd Schwan](assets/u_schwan1921.webp)
+
+Ogłoszenie o nowym nazwisku murarza z Prusinowa. Deutscher Reichsanzeiger, 11 lutego 1921 roku. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6)
+
+Tego samego dnia, pod tym samym numerem sprawy, nowe nazwisko dostał Johann Friedrich Schwanz. Był w Prusinowie robotnikiem dniówkowym. Miał 63 lata i pochodził z Trudnej. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8) Możliwe, że to ojciec i syn, ale gazeta tego nie mówi. Pół roku wcześniej nazwisko Schwanz zmienili też czterej mężczyźni z okolic Człuchowa. Pisze o tym [kronika Kołdowa](https://adamzorib.github.io/koldowo/#nazwisko1920).
 
 ### Zebranie w gorzelni
 
@@ -387,7 +433,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1888** — Gazeta pisze o spadku z Węgier dla robotnika N. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2)
 
+**7 I 1890** — Berlińska gazeta odpowiada na pytania o polowanie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6)
+
 **jesień 1891** — Zawala się ziemianka przy budowie szosy. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
+
+**28 III 1893** — Statut mleczarni w Trudnej. W zarządzie jest Theodor Weise. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24)
 
 **X 1893** — Weise sprzedaje wirówkę do mleka. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13)
 
@@ -399,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 VI 1899** — Zapowiedziana kolekta w Toruniu na kościół w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2)
 
+**VI 1899** — Gazeta podaje, że władze Kościoła dały na budowę 3000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3)
+
 **I 1900** — Gazeta podaje dwa dary na budowę, 800 i 750 marek. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_011_260110/page/n1)
 
 **7 VI 1900** — Kamień węgielny. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
@@ -407,7 +459,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1900** — Gazeta: kościół stoi w stanie surowym. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4)
 
+**17 III 1901** — Statut spółdzielczej gorzelni. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21)
+
 **24 IX 1901** — Zapowiedziany dzień poświęcenia kościoła. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672)
+
+**IV 1902** — Gazeta z Królewca pisze o wapnie na gruntach Prusinowa. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6)
+
+**II 1905** — Gazeta pisze o jeleniu, któremu ukradziono poroże. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
 
 **III 1912** — Nocny pożar u Eduarda Schulza. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4)
 
@@ -416,6 +474,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
 
 **14 XI 1914** — Selma Weise szuka kierownika majątku na czas wojny. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQK4A6QUTAPJTKHPCEG2LZO6HMH7GGP6?issuepage=12)
+
+**1 II 1921** — Dwaj mężczyźni zmieniają nazwisko Schwanz na Schwan. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6) [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8)
 
 **12 VII 1925** — Na zebranie pszczelarzy przychodzi za mało ludzi. [91](https://archive.org/details/mab-15/page/n278)
 
@@ -504,7 +564,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Otto i Johannes Weise** — synowie właściciela majątku
 
+**Theodor Weise** — ojciec Ottona, współzałożyciel mleczarni w Trudnej
+
 **Selma Weise** — wdowa po Ottonie, prowadziła majątek po 1914 roku
+
+**Albert Friedrich i Johann Friedrich Schwanz** — murarz i robotnik, od 1921 roku nosili nazwisko Schwan
 
 ### Gdzie szukać śladów rodziny?
 
@@ -957,6 +1021,51 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Breslauer Zeitung, 9 V 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) · DE  
    warunki dobrowolnej pożyczki państwowej na pięć procent — Odczyt ze skanu · XII 2026
+
+117. [Berliner Abendpost, 7 I 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6) · DE  
+   S. 6: odpowiedź redakcji dla „Jagdonkel” z Prützenwalde. — Odczyt ze skanu · XII 2026
+
+118. [Bautzener Nachrichten, 27 VI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLZIG22DR64W7DBZR7GVQUENG2NUTZUK?issuepage=5) · DE  
+   S. 5: zjazd Towarzystwa Gustawa Adolfa we Frankenbergu. Mówi pastor Müller z Lędyczka. — Odczyt ze skanu · XII 2026
+
+119. [Der Reichsbote, 16 VI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QG62WDV2KXMEDVGZ3VFSGKGCB5NR2SXP?issuepage=3) · DE  
+   S. 3: 3000 marek na budowę kościoła. Nazwa z błędem: „Trützenwalde im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
+
+120. [Dresdner Journal, 22 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MORCYFSLJGRMG4BZIL45PGJU2USOBJ?issuepage=6) · DE  
+   S. 6: zjazd w Zwickau, 5500 marek dla trzech gmin. — Odczyt ze skanu · XII 2026
+
+121. [Deutscher Reichsanzeiger, 26 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) · DE  
+   S. 21: sąd w Debrznie wpisuje spółdzielnię gorzelnianą z Prützenwalde. — Odczyt ze skanu · XII 2026
+
+122. [Deutscher Reichsanzeiger, 27 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28) · DE  
+   S. 28: zmiana w zarządzie gorzelni, Otto Weise zamiast Alberta Kathkego. — Odczyt ze skanu · XII 2026
+
+123. [Königsberger Hartungsche Zeitung, 30 IV 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PUMCDRJMHIQEI4FVF4PPSNESTUPTKSZT?issuepage=6) · DE  
+   S. 6: złoża wapna w Prützenwalde, Kappe i Hütte. — Odczyt ze skanu · XII 2026
+
+124. [Deutscher Reichsanzeiger, 16 IX 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I4XEJ6GGQNMVD2J2M3R5DN6QXIQLOOWX?issuepage=24) · DE  
+   S. 24: statut spółdzielczej mleczarni w Kappe z 28 marca 1893 roku. W zarządzie jest Theodor Weise. — Odczyt ze skanu · XII 2026
+
+125. [Deutscher Reichsanzeiger, 13 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OYFVVUFVC6BDA6SWTUI546CVL4EYT2?issuepage=29) · DE  
+   S. 29: mleczarnia w Kappe ma prowadzić także piekarnię parową. — Odczyt ze skanu · XII 2026
+
+126. [Deutscher Reichsanzeiger, 2 VIII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZSDVSO2SMWWIP4KNQEDYAS66PGSZSGYH?issuepage=18) · DE  
+   S. 18: Otto Weise w zarządzie mleczarni w Kappe na miejsce zmarłego Theodora. — Odczyt ze skanu · XII 2026
+
+127. [Deutsche Tageszeitung, 17 XI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6FQ4DBLNR45WYHAC6LXNE4RR5N5ZMGUQ?issuepage=8) · DE  
+   S. 8: nekrolog Ottona Weisego od spółdzielczej mleczarni i piekarni w Kappe. — Odczyt ze skanu · XII 2026
+
+128. [Walder Zeitung, 27 II 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6) · DE  
+   S. 6: „Der geprellte Jägersmann”, czyli „Oszukany myśliwy”. — Odczyt ze skanu · XII 2026
+
+129. [Berliner Tageblatt, 15 VIII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U56HSKKAE3C4W5OOUIKMTFAMUUISZLHI?issuepage=21) · DE  
+   S. 21: Weise z Prützenwalde kupuje Neufeld. — Odczyt ze skanu · XII 2026
+
+130. [Deutscher Reichsanzeiger, 11 II 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ATQYRNLQFLGVDCLI2XRNNFUVMC6IHOXF?issuepage=6) · DE  
+   S. 6: nowe nazwisko murarza Alberta Friedricha Schwanza. — Odczyt ze skanu · XII 2026
+
+131. [Deutscher Reichsanzeiger, 21 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTQQ5RW3UYPEO6WKHC3EB223Q4R4JGOI?issuepage=8) · DE  
+   S. 8: nowe nazwisko robotnika Johanna Friedricha Schwanza. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
