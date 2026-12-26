@@ -167,6 +167,10 @@ Gazeta z Gdańska o spadku robotnika z Prusinowa, 12 kwietnia 1888 roku. [75
 
 Jaka to była suma, widać z ogłoszenia sprzed czterech lat. Cały folwark numer 19 kosztował wtedy 43 tysiące marek. [26](https://archive.org/details/jbc.bj.uj.edu.pl.0413_NDIGCZAS040439_106857073) Gazeta podała tylko pierwszą literę nazwiska: N. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2) Czy pieniądze naprawdę przyszły, nie wiemy.
 
+### Trzy miejscowości, jedne zakupy
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Prusinowo połączono z [Cierzniami](https://adamzorib.github.io/cierznie/) i [Lędyczkiem](https://adamzorib.github.io/ledyczek/). Przewodniczył Kannenberg z Prusinowa, a zastępował go Schlüter, burmistrz Lędyczka. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### „Wujek od polowania”
 
 Na początku 1890 roku ktoś z Prusinowa zapytał berlińską gazetę o polowanie. Nazwiska nie znamy. Gazeta nazwała go „Jagdonkel”, czyli „wujek od polowania”. Jego pytań nie wydrukowała, tylko odpowiedzi. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6)
@@ -177,7 +181,7 @@ Na wspólnym terenie gospodarzy można było albo nie polować, albo wydzierżaw
 
 We wrześniu 1891 roku powiat szykował budowę szosy przez Prusinowo. Miała mieć ponad piętnaście kilometrów i kosztować 77 tysięcy marek. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_221_245794/page/n2) Późną jesienią prace już trwały. Robotnik, który tłukł kamienie na drogę, mieszkał przy niej z żoną i trojgiem dzieci w ziemiance. Pewnego wieczoru belki nad ich głowami zaczęły trzeszczeć. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
-Syn stał najbliżej drzwi i zdążył wyskoczyć. Na matkę i dwie dziewczynki zawalił się dach. Ludzie odkopali je po godzinie. Dziewczynki były prawie całe. Matka miała złamane ręce i nogi. Zawieziono ją do szpitala w [Człuchowie](https://adamzorib.github.io/czluchow/). [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
+Syn stał najbliżej drzwi i zdążył wyskoczyć. Na matkę i dwie dziewczynki zawalił się dach. Ludzie odkopali je po godzinie. Dziewczynki były prawie całe. Matka miała złamane ręce i nogi. Zawieziono ją do szpitala w Człuchowie. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
 ![Wypadek przy szosie](assets/ziemianka1891.webp)
 
@@ -269,6 +273,10 @@ Wiadomość o jeleniu bez poroża. Walder Zeitung, 27 lutego 1905 roku. [128](
 
 Hrabia załatwiał potem z leśnikiem wóz w Lędyczku. W tym czasie ktoś odciął jeleniowi wierzch czaszki i zabrał poroże. Do dnia, w którym to pisano, nikogo nie znaleziono. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/65YHZPDEYBSMU6FI3ZG2GVJGN7SUW4JE?issuepage=6)
 
+### Weise zabiera głos
+
+Na początku grudnia 1910 roku w [Człuchowie](https://adamzorib.github.io/czluchow/#bauernbund1910) zwołał zebranie Bauernbund, związek chłopów. Kto chciał odpowiedzieć mówcy, miał na to dziesięć minut. Ostro sprzeciwił mu się między innymi Weise z Prusinowa, najpewniej Otto. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) Opisała to gazeta, która stała po stronie przeciwników związku.
+
 ### Obudził ją dym
 
 W nocy na 20 marca 1912 roku zapalił się dom Eduarda Schulza. Ogień rozszedł się bardzo szybko. Spłonęła większość mebli i trzysta marek w gotówce. Żonę Schulza obudził zapach dymu. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4)
@@ -359,13 +367,13 @@ Uczniowie z Debrzna mieli w szkolnym zbiorze znaczków pismo z tamtych lat. J
 
 W lipcu 1948 roku kościół był już poświęcony dla katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html) Dziś ma wezwanie Matki Boskiej Królowej Polski. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
-### Tokarz
-
-W marcu 1966 roku dziewczyna z Prusinowa zapytała gazetę, gdzie może się dalej uczyć. Redakcja wskazała szkołę zawodową w Człuchowie. Były tam trzy kierunki: mechanik maszyn rolniczych, ślusarz i tokarz. Radziła wybrać ostatni, bo w zawodach „kobiecych” było mało miejsc. „Z decyzją nie można czekać”, dodała. Podania przyjmowano do 30 marca. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66174) Co wybrała dziewczyna, nie wiemy.
-
 ### Rozsady
 
 W 1953 roku we wsi założono spółdzielnię produkcyjną. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) Wiosną 1968 roku kobiety z Prusinowa miały hodować pod szkłem rozsady warzyw: kapusty, kalafiorów i pomidorów. Dostawały je gospodynie, które brały udział w konkursie na najlepszy ogród. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68093) Rok później w szkole wybuchł pożar. Winny był komin. Ogień szybko ugaszono. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69966)
+
+### Tokarz
+
+W marcu 1966 roku dziewczyna z Prusinowa zapytała gazetę, gdzie może się dalej uczyć. Redakcja wskazała szkołę zawodową w Człuchowie. Były tam trzy kierunki: mechanik maszyn rolniczych, ślusarz i tokarz. Radziła wybrać ostatni, bo w zawodach „kobiecych” było mało miejsc. „Z decyzją nie można czekać”, dodała. Podania przyjmowano do 30 marca. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66174) Co wybrała dziewczyna, nie wiemy.
 
 ### Woda i książki
 
@@ -443,6 +451,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1888** — Gazeta pisze o spadku z Węgier dla robotnika N. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690067/page/n2)
 
+**24 I 1889** — Rolnicy z Prusinowa, Cierzni i Lędyczka mają razem kupować nawozy. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 **7 I 1890** — Berlińska gazeta odpowiada na pytania o polowanie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UNLMMJ5BQVB4QRASQMUWY65PX2L2E2CX?issuepage=6)
 
 **jesień 1891** — Zawala się ziemianka przy budowie szosy. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
@@ -480,6 +490,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1907** — Gazeta: państwowe lasy kupiły majątek Wusters, dziś Ostrza. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6)
 
 **I 1909** — Weise szuka pomocnika. Mile widziany język polski. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SSUTUD6T7ZVPWCD3KWQ7QZEJOZE7DMYE?issuepage=4)
+
+**XII 1910** — Weise przemawia na zebraniu w Człuchowie. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9)
 
 **III 1912** — Nocny pożar u Eduarda Schulza. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4)
 
@@ -1101,6 +1113,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Norddeutsche Allgemeine Zeitung, 14 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNLTHNRGHCPHVL74ANYGIH5WQ2Z3PIGF?issuepage=6) · DE  
    S. 6: państwowe lasy kupują majątek Wusters koło Lędyczka. — Odczyt ze skanu · XII 2026
+
+139. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników, w czwartym Landeck, Peterswalde i Prützenwalde. — Odczyt ze skanu · XII 2026
+
+140. [Deutsche Tageszeitung, 11 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) · DE  
+   S. 9: zebranie związku Bauernbund w Człuchowie. Wśród mówców Weise z Prützenwalde. Gazeta stała po stronie przeciwników związku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
