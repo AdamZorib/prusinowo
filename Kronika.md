@@ -175,7 +175,11 @@ Gazeta z Grudziądza o pożegnaniu nauczyciela. [35](https://archive.org/detai
 
 ### Pan Weise
 
-Pierwszym naczelnikiem okręgu był od czerwca 1874 roku Kannenberg z Prusinowa. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) Potem ten urząd miał Weise, właściciel majątku pod wsią. Do okręgu należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ta sama osoba.
+Pierwszym naczelnikiem okręgu był od czerwca 1874 roku Kannenberg z Prusinowa. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) Potem ten urząd miał Weise, właściciel majątku pod wsią. Do okręgu należało kilka wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=263) W 1882 roku dawał co miesiąc 25 fenigów na biednych uczniów w Debrznie. [64](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W październiku 1893 roku Weise z Prusinowa sprzedawał przez gazetę ręczną wirówkę, czyli maszynę, która oddziela śmietanę od mleka. Chciał za nią 225 marek. Przerabiała sto litrów na godzinę i według ogłoszenia nie hałasowała. Pozbywał się jej, bo zakładano spółdzielnię mleczarską. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13) Gdzie, tego gazeta nie mówi. W 1897 roku na wystawie w Człuchowie dostał brązowy medal za źrebicę, 50 marek za krowy i 70 marek za byka. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ta sama osoba.
+
+![„Handcentrifuge für 225 Mk.”](assets/u_wirowka1893.webp)
+
+Po polsku: ręczna wirówka za 225 marek. Prützenwalde to dawna nazwa Prusinowa. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13)
 
 Synowie właściciela chodzili do szkoły w Debrznie. Otto, urodzony w 1878 roku, skończył ją w 1896 roku i chciał być rolnikiem. [77](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521) Johannes był prawie pięć lat młodszy. We wrześniu 1898 roku uczeń Weise, najpewniej on, dostał w szkole książkę „Nasz cesarz” za pilność i dobre zachowanie. [78](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523)
 
@@ -187,6 +191,12 @@ Do szkoły w Debrznie chodził wcześniej także Paul Kannenberg, syn właścic
 
 Kościół w Ostrzy stał na pustym polu. Opowiadano, że przed dwustu laty zbudował go tamtejszy właściciel. Miał przy tym walczyć z Polakami „z mieczem w ręku”. [33](https://archive.org/details/diechristlichewe0010vari) Był już w złym stanie, a prowadziła do niego zła, piaszczysta droga. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_260_247857/page/n4) W 1894 roku parafia postanowiła, że nowy stanie w Prusinowie, bo wieś leży bardziej pośrodku. Pieniędzy nie było. Rok później uchwalono, że najpierw trzeba je zebrać. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399) W 1896 roku wieś prosiła w gazecie: „Pomóżcie nam zbudować kościół!”. [33](https://archive.org/details/diechristlichewe0010vari) Z Westfalii przyszło 30 marek. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
+Na niedzielę 18 czerwca 1899 roku jeden z ewangelickich kościołów w Toruniu zapowiedział kolektę na budowę w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2) Ile zebrano, nie wiemy. W styczniu 1900 roku gazeta podała dwa większe dary. Synod, czyli zjazd ewangelików z całej prowincji, dał 800 marek. Towarzystwo Gustawa Adolfa z Gdańska, które wspierało parafie ewangelickie, przysłało 750 marek. Budowa miała ruszyć wiosną. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_011_260110/page/n1)
+
+![„Kirchbau in Prützenwalde”](assets/u_kolekta1899.webp)
+
+Zapowiedź nabożeństw w Toruniu. Przy drugim kościele zapisano, że pieniądze zbiera się na budowę w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2)
+
 ### 7 czerwca 1900
 
 Pochód ruszył spod domu gospodarza Bahra. Plac ozdobiono zielenią i chorągwiami. Pastor odczytał dokument, potem uderzono młotkiem i zamurowano go. Kościół miał się nazywać Chrystusowy. Obiad w hotelu Nitza w Lędyczku trwał do dziesiątej wieczorem. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
@@ -195,7 +205,7 @@ Pochód ruszył spod domu gospodarza Bahra. Plac ozdobiono zielenią i chorągw
 
 Relacja z uroczystości 7 czerwca 1900 roku. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
-Rok później zjazd ewangelików głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. Dostało prawie 1200 marek. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+W grudniu 1900 roku gazeta podała, że kościół stoi już w stanie surowym, czyli jeszcze bez wykończenia. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4) W 1901 roku zjazd Towarzystwa Gustawa Adolfa głosował, komu dać wielki dar na budowę. Prusinowo wygrało 31 do 13. Dostało prawie 1200 marek. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_151_163723) Poświęcenie kościoła zapowiedziano na 24 września 1901 roku. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672) Jesienią gospodarz Bahr i pastor Müller z Lędyczka dostali ordery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520760) W 1912 roku cała parafia zmieniła nazwę. Nie była już parafią Wusters, tylko Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
 ### Koniec wspólnej kasy
 
@@ -269,6 +279,10 @@ W 1953 roku we wsi założono spółdzielnię produkcyjną. [49](https://bibli
 
 Od 1954 roku Prusinowo i Rozwory należały do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) Cierznie. [50](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W 1961 roku ją zniesiono i obie wsie trafiły do Debrzna. [51](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) W marcu 1985 roku gazeta pisała, że wodociąg w Prusinowie jest dopiero w planach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) Działał za to punkt biblioteczny. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) Do 1988 roku zmeliorowano też tutejsze pola. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
 
+### Kilogram borowików
+
+W sierpniu 2000 roku gazeta pisała, że w gminie Debrzno chodzą na grzyby całe rodziny. Wielu ludzi dorabiało w ten sposób. Najwięcej zbieraczy spotykało się koło [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/), Prusinowa, Osowa i [Cierzni](https://adamzorib.github.io/cierznie/). W skupie za kilogram borowików albo kurek płacono około 10 złotych, a za kilogram podgrzybków tylko złotówkę. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875)
+
 ### Autobus o 6.30
 
 W styczniu 2001 roku reporter zapytał sołtysa, z czego jest dumny. „Nie ma takiej rzeczy, którą mógłbym się pochwalić”, usłyszał. Wieś miała 120 mieszkańców. Etat miało najpewniej tylko dwoje z nich. Całe rodziny żyły z rent i emerytur. Dzieci wstawały przed szóstą, bo szkolny autobus odjeżdżał o 6.30. Zanim objechał sąsiednie wsie i stanął w Debrznie, mijała godzina. Świetlicy obiecano kiedyś stoły do tenisa. „Do tej pory nie dojechały”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) Dwa lata później zapowiedziano tu dożynki całej gminy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
@@ -327,15 +341,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **jesień 1891** — Zawala się ziemianka przy budowie szosy. [29](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_288_155619)
 
+**X 1893** — Weise sprzedaje wirówkę do mleka. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13)
+
 **1896** — Prośba w gazecie: „Pomóżcie nam zbudować kościół!”. [33](https://archive.org/details/diechristlichewe0010vari)
 
 **VI 1897** — Medal dla Weisego za źrebicę. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507)
 
 **X 1898** — Pożegnanie nauczyciela Gehrkego. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
 
+**18 VI 1899** — Zapowiedziana kolekta w Toruniu na kościół w Prusinowie. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2)
+
+**I 1900** — Gazeta podaje dwa dary na budowę, 800 i 750 marek. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_011_260110/page/n1)
+
 **7 VI 1900** — Kamień węgielny. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
 **XI 1900** — Trzy wsie rozwiązują wspólną kasę. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1)
+
+**XII 1900** — Gazeta: kościół stoi w stanie surowym. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4)
 
 **24 IX 1901** — Zapowiedziany dzień poświęcenia kościoła. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672)
 
@@ -360,6 +382,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 I 1974** — Prusinowo zostaje parafią. Ksiądz mieszka w Lędyczku. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
 **13 IX 1980** — Parafia przechodzi do Lędyczka. [54](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
+
+**VIII 2000** — Gazeta pisze o grzybiarzach koło Prusinowa. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875)
 
 **19 I 2001** — Reporter pyta sołtysa, z czego jest dumny. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
 
@@ -808,6 +832,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [„Die Presse”, Toruń, nr 263, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2) · DE  
    Wiadomość z Debrzna z 6 listopada: poległ porucznik rezerwy Weise — Odczyt ze skanu · XII 2026
+
+96. [„Der Gesellige”, Grudziądz, nr 249, 22 października 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_249_246323/page/n13) · DE  
+   Ogłoszenie: Weise, Prützenwalde koło Cierzni, sprzedaje ręczną wirówkę — Odczyt ze skanu · XII 2026
+
+97. [„Thorner Presse”, Toruń, nr 140, 17 czerwca 1899](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_140_160895/page/n2) · DE  
+   Porządek nabożeństw na 18 czerwca 1899: kolekta na budowę kościoła w Prusinowie, „Diözese Schlochau” — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, Grudziądz, nr 11, 14 stycznia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_011_260110/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 12 stycznia: 800 i 750 marek na kościół w Prusinowie — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 296, 19 grudnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_296_260987/page/n4) · DE  
+   Wiadomość z Czarnego z 17 grudnia: kościół w Prusinowie w stanie surowym — Odczyt ze skanu · XII 2026
+
+100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875) · PL  
+   Notatka „Prawdziwki w cenie”: gdzie w gminie Debrzno zbiera się grzyby i ile płaci skup — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
