@@ -201,6 +201,10 @@ Rok później zjazd ewangelików głosował, komu dać wielki dar na budowę. Pr
 
 Prusinowo, [Rozwory](https://adamzorib.github.io/rozwory/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
 
+### Obudził ją dym
+
+W nocy na 20 marca 1912 roku zapalił się dom Eduarda Schulza. Ogień rozszedł się bardzo szybko. Spłonęła większość mebli i trzysta marek w gotówce. Żonę Schulza obudził zapach dymu. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4)
+
 ### Numer 2 i numer 9
 
 W 1914 roku w Prusinowie były dwa telefony. Weise miał numer 2, a Bahr numer 9. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
@@ -320,6 +324,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1900** — Trzy wsie rozwiązują wspólną kasę. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1)
 
 **24 IX 1901** — Zapowiedziany dzień poświęcenia kościoła. [38](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr208_101672)
+
+**III 1912** — Nocny pożar u Eduarda Schulza. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4)
 
 **1912** — Parafia Wusters zmienia nazwę na Prützenwalde. [42](https://poewangelicku.pl/przewodnik/dziedzictwo/prusinowo.html)
 
@@ -777,6 +783,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [„Märkische Bienenzeitung”, rocznik 16, 1926](https://archive.org/details/mab-16/page/n39) · DE  
    Prośba do członków koła o liczby za 1925 rok. Wiadomość kończy się na następnej stronie — Odczyt ze skanu · XII 2026
+
+93. [„Die Presse”, Toruń, nr 69, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4) · DE  
+   Wiadomość z 20 marca: nocny pożar u Eduarda Schulza — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
