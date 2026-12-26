@@ -213,7 +213,7 @@ W 1914 roku w Prusinowie były dwa telefony. Weise miał numer 2, a Bahr num
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 115 wpisów z miejscem Prützenwalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Pützenwalde. To 86 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: August Plantiko. Z 1915 roku: Karl Bahr, Emil Stolp, Emil Radeske, Paul Sengpiehl, Robert Hüske, Weise (bez imienia), Otto Bleck, August Plantikow, Albert Loriadis, Max Schwanz. Z 1916 roku: Paul Kaaz, Otto Panknin, Theodor Berg, Friedrich Kopischke. Z 1917 roku: Karl Schulz, Otto Hahlweg, Friedrich Machnick, Paul Schewe, Paul Hahlweg, Otto Nimtz, Friedrich Schulz. Z 1918 roku: Ernst Hackbarth, Theodor Loriades, Karl Maschke, August Adam. Przy nazwiskach Otto Bleck i Theodor Berg późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [94](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: August Plantiko. Z 1915 roku: Karl Bahr, Emil Stolp, Emil Radeske, Paul Sengpiehl, Robert Hüske, Weise (bez imienia), Otto Bleck, August Plantikow, Albert Loriadis, Max Schwanz. Z 1916 roku: Paul Kaaz, Otto Panknin, Theodor Berg, Friedrich Kopischke. Z 1917 roku: Karl Schulz, Otto Hahlweg, Friedrich Machnick, Paul Schewe, Paul Hahlweg, Otto Nimtz, Friedrich Schulz. Z 1918 roku: Ernst Hackbarth, Theodor Loriades, Karl Maschke, August Adam. Przy nazwiskach Otto Bleck i Theodor Berg późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [94](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Theodor Loriades z 93. rezerwowego pułku piechoty był w 1915 roku ranny na trzech listach. W maju 1918 roku podano, że nie żyje. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -804,7 +804,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z 20 marca: nocny pożar u Eduarda Schulza — Odczyt ze skanu · XII 2026
 
 94. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 115 wpisów z miejscem Prützenwalde, Kreis Schlochau, 86 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Pützenwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 115 wpisów z miejscem Prützenwalde, Kreis Schlochau, 86 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Pützenwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 95. [„Die Presse”, Toruń, nr 263, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_263_168822/page/n2) · DE  
    Wiadomość z Debrzna z 6 listopada: poległ porucznik rezerwy Weise — Odczyt ze skanu · XII 2026
